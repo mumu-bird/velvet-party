@@ -1,0 +1,99 @@
+{
+  "studioName": "Velvet Party",
+  "studioTagline": "After-Dark Party & Couple Micro-Games — No Download, No Login, Instant Chemistry.",
+  "domain": "https://velvetparty.app",
+  "supportEmail": "hello@velvetparty.app",
+  "paddle": {
+    "environment": "sandbox",
+    "clientToken": "",
+    "note": "Primary MoR (5% + $0.50 flat global). Lemon Squeezy sunsetting Mar 2027."
+  },
+  "posthog": {
+    "apiKey": "",
+    "apiHost": "https://us.i.posthog.com"
+  },
+  "sameAs": [
+    "https://www.producthunt.com/products/velvet-party",
+    "https://x.com/velvetpartyapp",
+    "https://www.tiktok.com/@velvetpartyapp",
+    "https://www.youtube.com/@velvetpartyapp",
+    "https://velvetparty.itch.io"
+  ],
+  "pricing": {
+    "partyPass": {
+      "sku": "party_pass_48h",
+      "name": "48h Party Pass",
+      "price": 2.99,
+      "currency": "USD",
+      "durationHours": 48,
+      "pitch": "One host unlocks After Dark & unlimited Rerolls for the whole room."
+    },
+    "tokenPack": {
+      "sku": "token_pack_5",
+      "name": "5x Reroll & Peek Chips",
+      "price": 2.99,
+      "currency": "USD",
+      "tokens": 5,
+      "pitch": "Skip awkward traps, reroll destiny, or peek hidden prompts anytime."
+    },
+    "orderBump": {
+      "sku": "order_bump_spicy",
+      "name": "Secret Vault Bonus Deck (+40 Unhinged Prompts)",
+      "price": 0.99,
+      "currency": "USD",
+      "pitch": "Bundle with your Party Pass for just +$0.99."
+    },
+    "allAccessQuarter": {
+      "sku": "studio_all_access_qtr",
+      "name": "Studio All-Access (3 Months)",
+      "price": 9.99,
+      "currency": "USD",
+      "durationDays": 90,
+      "upsellDelta": 7.00,
+      "pitch": "Unlock ALL Velvet Party games & future drops for 3 months."
+    },
+    "allAccessAnnual": {
+      "sku": "studio_all_access_yr",
+      "name": "Studio All-Access (Annual)",
+      "price": 19.99,
+      "currency": "USD",
+      "durationDays": 365,
+      "pitch": "Best value: every party, couple & parallel-life deck all year."
+    }
+  },
+  "games": [
+    {
+      "id": "truth-or-dare",
+      "slug": "truth-or-dare",
+      "shortName": "Spicy Truth or Dare",
+      "name": "Velvet Vault: Spicy Truth or Dare",
+      "badge": "Most Popular",
+      "players": "2–8 Players",
+      "duration": "15–45 min",
+      "tagline": "Pass one phone. Bet chips, draw sealed truths or dares, and turn up the heat from Safe to After Dark.",
+      "category": "Party & Couple Game"
+    },
+    {
+      "id": "what-if",
+      "slug": "what-if",
+      "shortName": "What If? Parallel Life",
+      "name": "What If? Parallel Life Gacha",
+      "badge": "TikTok Viral",
+      "players": "1–4 Players",
+      "duration": "5–20 min",
+      "tagline": "Type a midnight confession or reckless wish. Spin N / R / SR / SSR alternate-timeline endings in Day or After Dark mode.",
+      "category": "Interactive Story Gacha"
+    },
+    {
+      "id": "red-flag-meter",
+      "slug": "red-flag-meter",
+      "shortName": "Red Flag & Roast",
+      "name": "Red Flag Meter & Couple Roast",
+      "badge": "New Drop",
+      "players": "2–8 Players",
+      "duration": "10–30 min",
+      "tagline": "Expose situationships, vote Green Flag vs. Red Flag, and survive unhinged friend-group roasts without downloading an app.",
+      "category": "Social Icebreaker"
+    }
+  ]
+}

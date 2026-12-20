@@ -1,0 +1,53 @@
+{
+  "note": "PG-13 compliant US Gen-Z slang hook library for TikTok / IG Reels / YouTube Shorts 6-slide carousels (Spec 04)",
+  "batches": [
+    {
+      "id": "situationship-expose-01",
+      "gameId": "truth-or-dare",
+      "persona": "College / Situationship Account",
+      "targetUrl": "https://velvetparty.app/play/flirty-truth-or-dare-for-couples/?utm_source=tiktok&utm_medium=slideshow&utm_campaign=situationship-expose-01",
+      "slide1Hook": "5 questions that will immediately expose your situationship tonight",
+      "slide1Sub": "Send this to the person you're 'just friends' with 👀",
+      "slides2to5": [
+        "What's something you've passed off as a joke that was 100% flirting?",
+        "If I texted 'Still up?' tonight, what would you hope came next?",
+        "Which part of tonight would be hardest to explain to someone who thinks we're just friends?",
+        "Have you ever taken the long way home just to get five more minutes with me?"
+      ],
+      "slide6BlurredHook": "Slide 5 got someone kicked out of the group chat... Tap link in bio to play free (no download).",
+      "caption": "Be honest, which slide made you nervous? 👀 Play all 40+ prompts free in browser (zero download) — link in bio. #situationship #partygames #couplesgame #redflag #datenight"
+    },
+    {
+      "id": "house-party-unhinged-02",
+      "gameId": "red-flag-meter",
+      "persona": "House Party / Pregame Account",
+      "targetUrl": "https://velvetparty.app/play/house-party-point-on-three-game/?utm_source=tiktok&utm_medium=slideshow&utm_campaign=house-party-unhinged-02",
+      "slide1Hook": "POV: The house party is dead quiet until someone opens this on one phone",
+      "slide1Sub": "Point on 3 — no lying under oath 🚩",
+      "slides2to5": [
+        "Who in this room is most likely to text their ex after two drinks?",
+        "They watch your story in 30 seconds but take 14 hours to text back. Green flag or red flag?",
+        "Who is the group's unofficial FBI investigator before a first date?",
+        "Who says 'I'm 5 minutes away' while literally still in the shower?"
+      ],
+      "slide6BlurredHook": "The last prompt exposed the whole table. Free browser link in bio (no app store).",
+      "caption": "Tag the friend who definitely gets pointed at on slide 4 💀 Free one-phone game in bio. #houseparty #partygame #pregame #friendgroup #tea"
+    },
+    {
+      "id": "what-if-midnight-03",
+      "gameId": "what-if",
+      "persona": "Late-Night Overthinker Account",
+      "targetUrl": "https://velvetparty.app/play/what-if-i-texted-my-ex-generator/?utm_source=tiktok&utm_medium=slideshow&utm_campaign=what-if-midnight-03",
+      "slide1Hook": "3 AM 'What if I sent that text?' alternate timelines (N to SSR)",
+      "slide1Sub": "Which rarity did you pull? ✨",
+      "slides2to5": [
+        "[N] Autocorrect: You send 'miss you' — your phone changes it to 'miso' and they send a soup recipe.",
+        "[R] The Director's Cut: Six seconds of rain in a voice note, a laugh, then 'Come over.'",
+        "[SR] Typing…: The three dots vanish for ten minutes before your phone rings at 1:14 AM.",
+        "[SSR] Out of Drafts: Years later you compare timestamps — both messages crossed in the air at the exact same second."
+      ],
+      "slide6BlurredHook": "Spin your own After Dark parallel timeline free — link in bio (no login).",
+      "caption": "Type your reckless 2 AM 'What if...' and see if you pull an SSR ending. Free link in bio. #whatif #midnightthoughts #storytime #situationship #parallellife"
+    }
+  ]
+}

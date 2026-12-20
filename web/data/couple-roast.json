@@ -1,0 +1,36 @@
+{
+  "gameId": "red-flag-meter",
+  "modes": ["situationship", "coupleRoast", "friendGroup"],
+  "prompts": {
+    "situationship": [
+      { "prompt": "They watch your Instagram story within 30 seconds, but take 14 hours to reply to your text.", "roast": "Certified bench-warmer energy. Vote Red Flag or Green Flag and defend your life.", "severity": "spicy" },
+      { "prompt": "They say 'I'm not looking for labels right now' while acting jealous when you mention a coworker.", "roast": "Exclusive benefits, zero subscription fee. Call them out.", "severity": "spicy" },
+      { "prompt": "They still have their ex's Netflix profile logged in 'just for the algorithm.'", "roast": "Is it convenience or emotional squatting? Room votes now.", "severity": "flirty" },
+      { "prompt": "They send a 4-minute voice note instead of a 2-sentence text.", "roast": "Podcast host behavior or elite communication? Decide.", "severity": "safe" },
+      { "prompt": "They keep a ranked list of past dates in their Notes app.", "roast": "Unhinged spreadsheet energy—or smart data analytics?", "severity": "spicy" },
+      { "prompt": "They remember your exact coffee order after meeting you once.", "roast": "Green flag king/queen or mildly terrifying stalker?", "severity": "safe" },
+      { "prompt": "They only text you after 11:30 PM on Fridays with 'wyd?'", "roast": "Zero effort, maximum audacity. Verdict?", "severity": "spicy" },
+      { "prompt": "They introduce you to their dog before their friends.", "roast": "Honestly, the dog's opinion matters more anyway.", "severity": "safe" }
+    ],
+    "coupleRoast": [
+      { "prompt": "Who would accidentally start a 45-minute argument over what to order for dinner?", "roast": "Point on 3. Whoever gets pointed at has to pick tonight's next snack.", "severity": "safe" },
+      { "prompt": "Who is definitely the one checking the other person's location 'just to see if they left work yet'?", "roast": "Be honest—no lying under oath.", "severity": "flirty" },
+      { "prompt": "Who would survive longer if you both went on a reality dating show?", "roast": "Give your exact strategy for making it to the finale.", "severity": "flirty" },
+      { "prompt": "Who takes 40 photos and still posts the first one?", "roast": "Confess and show your camera roll count.", "severity": "safe" },
+      { "prompt": "Who fell first, and who fell harder?", "roast": "Both answer on 3—if you disagree, loser spends a chip.", "severity": "flirty" },
+      { "prompt": "Who would fold first during a silent treatment?", "roast": "Estimate the exact number of minutes you'd last.", "severity": "safe" },
+      { "prompt": "Who gives the more unhinged late-night pep talks?", "roast": "Deliver a 10-second pep talk right now.", "severity": "safe" },
+      { "prompt": "Who is secretly more jealous when someone flirts with the other?", "roast": "Name the last time you noticed and said nothing.", "severity": "spicy" }
+    ],
+    "friendGroup": [
+      { "prompt": "Who in this room is most likely to text their ex after two drinks?", "roast": "Point on 3. Majority vote has to hand over their phone for 10 seconds (locked).", "severity": "spicy" },
+      { "prompt": "Who is the group's unofficial FBI investigator before a first date?", "roast": "Reveal the deepest LinkedIn or Venmo dig you've ever pulled off.", "severity": "flirty" },
+      { "prompt": "Who says 'I'm 5 minutes away' while still in the shower?", "roast": "No defense allowed. Accept your crown.", "severity": "safe" },
+      { "prompt": "Who would accidentally marry someone for the plot?", "roast": "Explain the plot twist that would make you say yes.", "severity": "flirty" },
+      { "prompt": "Who has the most chaotic Hinge/dating-app screenshots saved in a secret folder?", "roast": "Describe the wildest opener without naming names.", "severity": "spicy" },
+      { "prompt": "Who is the first to leave a party without saying goodbye (Irish exit champion)?", "roast": "Rate your best disappearance out of 10.", "severity": "safe" },
+      { "prompt": "Who gives elite relationship advice that they never follow themselves?", "roast": "Drop one piece of advice you broke this year.", "severity": "flirty" },
+      { "prompt": "Who would get kicked out of a quiet library first?", "roast": "Demonstrate your 'whisper' voice.", "severity": "safe" }
+    ]
+  }
+}

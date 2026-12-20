@@ -1,0 +1,5 @@
+web/dist/
+automation/slideshow-factory/output/
+automation/scripts/latest-feishu-briefing.json
+.DS_Store
+node_modules/

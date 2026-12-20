@@ -1,0 +1,82 @@
+{
+  "name": "Velvet Party - Reddit Demand Radar to Feishu Approval",
+  "nodes": [
+    {
+      "id": "cron-1",
+      "name": "Every 4 Hours",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [200, 300],
+      "parameters": {
+        "rule": {
+          "interval": [{ "field": "hours", "hoursInterval": 4 }]
+        }
+      }
+    },
+    {
+      "id": "reddit-fetch",
+      "name": "Fetch Reddit Intent Posts",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [440, 300],
+      "parameters": {
+        "url": "https://www.reddit.com/r/PartyGames+LongDistance+DateNight+SideProject/search.json?q=party+game+OR+truth+or+dare+OR+bored+with+gf+OR+icebreaker&sort=new&restrict_sr=1&limit=15",
+        "options": {
+          "headers": {
+            "User-Agent": "VelvetPartyRadar/1.0"
+          }
+        }
+      }
+    },
+    {
+      "id": "filter-intent",
+      "name": "Filter High-Intent Threads",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [680, 300],
+      "parameters": {
+        "jsCode": "const posts = ($input.first().json.data?.children || []).map(c => c.data);\nconst keywords = /(looking for|recommend|party game|truth or dare|date night|long distance|icebreaker|drinking game)/i;\nreturn posts\n  .filter(p => keywords.test(`${p.title} ${p.selftext}`) && p.num_comments < 35)\n  .slice(0, 5)\n  .map(p => ({ json: { title: p.title, subreddit: p.subreddit, url: `https://reddit.com${p.permalink}`, snippet: (p.selftext || '').slice(0, 300) } }));"
+      }
+    },
+    {
+      "id": "llm-draft",
+      "name": "Draft Authentic English Reply (Compliant OpenAI/DeepSeek/Qwen3)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [920, 300],
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.COMPLIANT_LLM_BASE_URL || 'https://api.openai.com/v1'}}/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Authorization", "value": "=Bearer {{$env.COMPLIANT_LLM_API_KEY}}" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\"model\": \"gpt-4o-mini\", \"messages\": [{\"role\": \"system\", \"content\": \"Write a helpful, casual, zero-spam Reddit reply in natural American English. Recommend 2 general ideas plus naturally mention velvetparty.app (no download, free instant play). Keep under 80 words, PG-13.\"}, {\"role\": \"user\", \"content\": \"Subreddit: r/{{$json.subreddit}}\\nTitle: {{$json.title}}\\nBody: {{$json.snippet}}\"}]}"
+      }
+    },
+    {
+      "id": "feishu-card",
+      "name": "Send Feishu Approval Card",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1160, 300],
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.FEISHU_WEBHOOK_URL}}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\"msg_type\": \"interactive\", \"card\": {\"header\": {\"title\": {\"tag\": \"plain_text\", \"content\": \"🎯 Reddit 高意向需求帖（人工确认发送）\"}, \"template\": \"blue\"}, \"elements\": [{\"tag\": \"markdown\", \"content\": \"**帖子**：{{$node['Filter High-Intent Threads'].json.title}}\\n**链接**：{{$node['Filter High-Intent Threads'].json.url}}\\n\\n**AI 草拟英文回复（可直接复制）**：\\n{{$json.choices[0].message.content}}\"}]}}"
+      }
+    }
+  ],
+  "connections": {
+    "Every 4 Hours": { "main": [[{ "node": "Fetch Reddit Intent Posts", "type": "main", "index": 0 }]] },
+    "Fetch Reddit Intent Posts": { "main": [[{ "node": "Filter High-Intent Threads", "type": "main", "index": 0 }]] },
+    "Filter High-Intent Threads": { "main": [[{ "node": "Draft Authentic English Reply (Compliant OpenAI/DeepSeek/Qwen3)", "type": "main", "index": 0 }]] },
+    "Draft Authentic English Reply (Compliant OpenAI/DeepSeek/Qwen3)": { "main": [[{ "node": "Send Feishu Approval Card", "type": "main", "index": 0 }]] }
+  }
+}

@@ -1,0 +1,1506 @@
+{
+  "generatedAt": "2026-12-20T03:06:12.632Z",
+  "count": 60,
+  "scenarios": [
+    {
+      "slug": "clean-truth-or-dare-for-couples",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "safe",
+      "audience": "Couples",
+      "vibe": "Clean & Funny",
+      "players": "2 Players",
+      "title": "Clean & Funny Truth or Dare for Couples (Play Free Online)",
+      "h1": "Clean & Funny Truth or Dare for Couples",
+      "description": "Play clean & funny Truth or Dare for couples right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play clean & funny Truth or Dare for couples online?",
+          "a": "Open Velvet Party on one phone, pick the Clean & Funny deck, and pass the screen around (2 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for couples?",
+          "a": "Yes—this deck is specifically tuned for couples (2 Players) with clean & funny tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "flirty-truth-or-dare-for-couples",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "flirty",
+      "audience": "Couples",
+      "vibe": "Flirty & Playful",
+      "players": "2 Players",
+      "title": "Flirty & Playful Truth or Dare for Couples (Play Free Online)",
+      "h1": "Flirty & Playful Truth or Dare for Couples",
+      "description": "Play flirty & playful Truth or Dare for couples right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play flirty & playful Truth or Dare for couples online?",
+          "a": "Open Velvet Party on one phone, pick the Flirty & Playful deck, and pass the screen around (2 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for couples?",
+          "a": "Yes—this deck is specifically tuned for couples (2 Players) with flirty & playful tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "spicy-truth-or-dare-for-couples",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "afterDark",
+      "audience": "Couples",
+      "vibe": "Spicy After Dark",
+      "players": "2 Players",
+      "title": "Spicy After Dark Truth or Dare for Couples (Play Free Online)",
+      "h1": "Spicy After Dark Truth or Dare for Couples",
+      "description": "Play spicy after dark Truth or Dare for couples right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play spicy after dark Truth or Dare for couples online?",
+          "a": "Open Velvet Party on one phone, pick the Spicy After Dark deck, and pass the screen around (2 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for couples?",
+          "a": "Yes—this deck is specifically tuned for couples (2 Players) with spicy after dark tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "clean-truth-or-dare-for-long-distance-couples",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "safe",
+      "audience": "Long-Distance Couples",
+      "vibe": "Clean & Funny",
+      "players": "2 Players (FaceTime / Zoom)",
+      "title": "Clean & Funny Truth or Dare for Long-Distance Couples (Play Free Online)",
+      "h1": "Clean & Funny Truth or Dare for Long-Distance Couples",
+      "description": "Play clean & funny Truth or Dare for long-distance couples right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play clean & funny Truth or Dare for long-distance couples online?",
+          "a": "Open Velvet Party on one phone, pick the Clean & Funny deck, and pass the screen around (2 Players (FaceTime / Zoom)). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for long-distance couples?",
+          "a": "Yes—this deck is specifically tuned for long-distance couples (2 Players (FaceTime / Zoom)) with clean & funny tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "flirty-truth-or-dare-for-long-distance-couples",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "flirty",
+      "audience": "Long-Distance Couples",
+      "vibe": "Flirty & Playful",
+      "players": "2 Players (FaceTime / Zoom)",
+      "title": "Flirty & Playful Truth or Dare for Long-Distance Couples (Play Free Online)",
+      "h1": "Flirty & Playful Truth or Dare for Long-Distance Couples",
+      "description": "Play flirty & playful Truth or Dare for long-distance couples right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play flirty & playful Truth or Dare for long-distance couples online?",
+          "a": "Open Velvet Party on one phone, pick the Flirty & Playful deck, and pass the screen around (2 Players (FaceTime / Zoom)). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for long-distance couples?",
+          "a": "Yes—this deck is specifically tuned for long-distance couples (2 Players (FaceTime / Zoom)) with flirty & playful tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "spicy-truth-or-dare-for-long-distance-couples",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "afterDark",
+      "audience": "Long-Distance Couples",
+      "vibe": "Spicy After Dark",
+      "players": "2 Players (FaceTime / Zoom)",
+      "title": "Spicy After Dark Truth or Dare for Long-Distance Couples (Play Free Online)",
+      "h1": "Spicy After Dark Truth or Dare for Long-Distance Couples",
+      "description": "Play spicy after dark Truth or Dare for long-distance couples right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play spicy after dark Truth or Dare for long-distance couples online?",
+          "a": "Open Velvet Party on one phone, pick the Spicy After Dark deck, and pass the screen around (2 Players (FaceTime / Zoom)). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for long-distance couples?",
+          "a": "Yes—this deck is specifically tuned for long-distance couples (2 Players (FaceTime / Zoom)) with spicy after dark tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "clean-truth-or-dare-for-college-party",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "safe",
+      "audience": "College House Parties",
+      "vibe": "Clean & Funny",
+      "players": "4–8 Players",
+      "title": "Clean & Funny Truth or Dare for College House Parties (Play Free Online)",
+      "h1": "Clean & Funny Truth or Dare for College House Parties",
+      "description": "Play clean & funny Truth or Dare for college house parties right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play clean & funny Truth or Dare for college house parties online?",
+          "a": "Open Velvet Party on one phone, pick the Clean & Funny deck, and pass the screen around (4–8 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for college house parties?",
+          "a": "Yes—this deck is specifically tuned for college house parties (4–8 Players) with clean & funny tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "flirty-truth-or-dare-for-college-party",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "flirty",
+      "audience": "College House Parties",
+      "vibe": "Flirty & Playful",
+      "players": "4–8 Players",
+      "title": "Flirty & Playful Truth or Dare for College House Parties (Play Free Online)",
+      "h1": "Flirty & Playful Truth or Dare for College House Parties",
+      "description": "Play flirty & playful Truth or Dare for college house parties right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play flirty & playful Truth or Dare for college house parties online?",
+          "a": "Open Velvet Party on one phone, pick the Flirty & Playful deck, and pass the screen around (4–8 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for college house parties?",
+          "a": "Yes—this deck is specifically tuned for college house parties (4–8 Players) with flirty & playful tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "spicy-truth-or-dare-for-college-party",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "afterDark",
+      "audience": "College House Parties",
+      "vibe": "Spicy After Dark",
+      "players": "4–8 Players",
+      "title": "Spicy After Dark Truth or Dare for College House Parties (Play Free Online)",
+      "h1": "Spicy After Dark Truth or Dare for College House Parties",
+      "description": "Play spicy after dark Truth or Dare for college house parties right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play spicy after dark Truth or Dare for college house parties online?",
+          "a": "Open Velvet Party on one phone, pick the Spicy After Dark deck, and pass the screen around (4–8 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for college house parties?",
+          "a": "Yes—this deck is specifically tuned for college house parties (4–8 Players) with spicy after dark tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "clean-truth-or-dare-for-best-friends",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "safe",
+      "audience": "Best Friends",
+      "vibe": "Clean & Funny",
+      "players": "2–6 Players",
+      "title": "Clean & Funny Truth or Dare for Best Friends (Play Free Online)",
+      "h1": "Clean & Funny Truth or Dare for Best Friends",
+      "description": "Play clean & funny Truth or Dare for best friends right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play clean & funny Truth or Dare for best friends online?",
+          "a": "Open Velvet Party on one phone, pick the Clean & Funny deck, and pass the screen around (2–6 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for best friends?",
+          "a": "Yes—this deck is specifically tuned for best friends (2–6 Players) with clean & funny tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "flirty-truth-or-dare-for-best-friends",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "flirty",
+      "audience": "Best Friends",
+      "vibe": "Flirty & Playful",
+      "players": "2–6 Players",
+      "title": "Flirty & Playful Truth or Dare for Best Friends (Play Free Online)",
+      "h1": "Flirty & Playful Truth or Dare for Best Friends",
+      "description": "Play flirty & playful Truth or Dare for best friends right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play flirty & playful Truth or Dare for best friends online?",
+          "a": "Open Velvet Party on one phone, pick the Flirty & Playful deck, and pass the screen around (2–6 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for best friends?",
+          "a": "Yes—this deck is specifically tuned for best friends (2–6 Players) with flirty & playful tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "spicy-truth-or-dare-for-best-friends",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "afterDark",
+      "audience": "Best Friends",
+      "vibe": "Spicy After Dark",
+      "players": "2–6 Players",
+      "title": "Spicy After Dark Truth or Dare for Best Friends (Play Free Online)",
+      "h1": "Spicy After Dark Truth or Dare for Best Friends",
+      "description": "Play spicy after dark Truth or Dare for best friends right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play spicy after dark Truth or Dare for best friends online?",
+          "a": "Open Velvet Party on one phone, pick the Spicy After Dark deck, and pass the screen around (2–6 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for best friends?",
+          "a": "Yes—this deck is specifically tuned for best friends (2–6 Players) with spicy after dark tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "clean-truth-or-dare-for-first-date",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "safe",
+      "audience": "First Dates",
+      "vibe": "Clean & Funny",
+      "players": "2 Players",
+      "title": "Clean & Funny Truth or Dare for First Dates (Play Free Online)",
+      "h1": "Clean & Funny Truth or Dare for First Dates",
+      "description": "Play clean & funny Truth or Dare for first dates right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play clean & funny Truth or Dare for first dates online?",
+          "a": "Open Velvet Party on one phone, pick the Clean & Funny deck, and pass the screen around (2 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for first dates?",
+          "a": "Yes—this deck is specifically tuned for first dates (2 Players) with clean & funny tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "flirty-truth-or-dare-for-first-date",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "flirty",
+      "audience": "First Dates",
+      "vibe": "Flirty & Playful",
+      "players": "2 Players",
+      "title": "Flirty & Playful Truth or Dare for First Dates (Play Free Online)",
+      "h1": "Flirty & Playful Truth or Dare for First Dates",
+      "description": "Play flirty & playful Truth or Dare for first dates right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play flirty & playful Truth or Dare for first dates online?",
+          "a": "Open Velvet Party on one phone, pick the Flirty & Playful deck, and pass the screen around (2 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for first dates?",
+          "a": "Yes—this deck is specifically tuned for first dates (2 Players) with flirty & playful tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "spicy-truth-or-dare-for-first-date",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "afterDark",
+      "audience": "First Dates",
+      "vibe": "Spicy After Dark",
+      "players": "2 Players",
+      "title": "Spicy After Dark Truth or Dare for First Dates (Play Free Online)",
+      "h1": "Spicy After Dark Truth or Dare for First Dates",
+      "description": "Play spicy after dark Truth or Dare for first dates right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play spicy after dark Truth or Dare for first dates online?",
+          "a": "Open Velvet Party on one phone, pick the Spicy After Dark deck, and pass the screen around (2 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for first dates?",
+          "a": "Yes—this deck is specifically tuned for first dates (2 Players) with spicy after dark tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "clean-truth-or-dare-for-girls-night",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "safe",
+      "audience": "Girls' Night In",
+      "vibe": "Clean & Funny",
+      "players": "3–8 Players",
+      "title": "Clean & Funny Truth or Dare for Girls' Night In (Play Free Online)",
+      "h1": "Clean & Funny Truth or Dare for Girls' Night In",
+      "description": "Play clean & funny Truth or Dare for girls' night in right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play clean & funny Truth or Dare for girls' night in online?",
+          "a": "Open Velvet Party on one phone, pick the Clean & Funny deck, and pass the screen around (3–8 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for girls' night in?",
+          "a": "Yes—this deck is specifically tuned for girls' night in (3–8 Players) with clean & funny tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "flirty-truth-or-dare-for-girls-night",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "flirty",
+      "audience": "Girls' Night In",
+      "vibe": "Flirty & Playful",
+      "players": "3–8 Players",
+      "title": "Flirty & Playful Truth or Dare for Girls' Night In (Play Free Online)",
+      "h1": "Flirty & Playful Truth or Dare for Girls' Night In",
+      "description": "Play flirty & playful Truth or Dare for girls' night in right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play flirty & playful Truth or Dare for girls' night in online?",
+          "a": "Open Velvet Party on one phone, pick the Flirty & Playful deck, and pass the screen around (3–8 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for girls' night in?",
+          "a": "Yes—this deck is specifically tuned for girls' night in (3–8 Players) with flirty & playful tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "spicy-truth-or-dare-for-girls-night",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "afterDark",
+      "audience": "Girls' Night In",
+      "vibe": "Spicy After Dark",
+      "players": "3–8 Players",
+      "title": "Spicy After Dark Truth or Dare for Girls' Night In (Play Free Online)",
+      "h1": "Spicy After Dark Truth or Dare for Girls' Night In",
+      "description": "Play spicy after dark Truth or Dare for girls' night in right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play spicy after dark Truth or Dare for girls' night in online?",
+          "a": "Open Velvet Party on one phone, pick the Spicy After Dark deck, and pass the screen around (3–8 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for girls' night in?",
+          "a": "Yes—this deck is specifically tuned for girls' night in (3–8 Players) with spicy after dark tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "clean-truth-or-dare-for-double-date",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "safe",
+      "audience": "Double Dates",
+      "vibe": "Clean & Funny",
+      "players": "4 Players",
+      "title": "Clean & Funny Truth or Dare for Double Dates (Play Free Online)",
+      "h1": "Clean & Funny Truth or Dare for Double Dates",
+      "description": "Play clean & funny Truth or Dare for double dates right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play clean & funny Truth or Dare for double dates online?",
+          "a": "Open Velvet Party on one phone, pick the Clean & Funny deck, and pass the screen around (4 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for double dates?",
+          "a": "Yes—this deck is specifically tuned for double dates (4 Players) with clean & funny tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "flirty-truth-or-dare-for-double-date",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "flirty",
+      "audience": "Double Dates",
+      "vibe": "Flirty & Playful",
+      "players": "4 Players",
+      "title": "Flirty & Playful Truth or Dare for Double Dates (Play Free Online)",
+      "h1": "Flirty & Playful Truth or Dare for Double Dates",
+      "description": "Play flirty & playful Truth or Dare for double dates right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play flirty & playful Truth or Dare for double dates online?",
+          "a": "Open Velvet Party on one phone, pick the Flirty & Playful deck, and pass the screen around (4 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for double dates?",
+          "a": "Yes—this deck is specifically tuned for double dates (4 Players) with flirty & playful tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "spicy-truth-or-dare-for-double-date",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "afterDark",
+      "audience": "Double Dates",
+      "vibe": "Spicy After Dark",
+      "players": "4 Players",
+      "title": "Spicy After Dark Truth or Dare for Double Dates (Play Free Online)",
+      "h1": "Spicy After Dark Truth or Dare for Double Dates",
+      "description": "Play spicy after dark Truth or Dare for double dates right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play spicy after dark Truth or Dare for double dates online?",
+          "a": "Open Velvet Party on one phone, pick the Spicy After Dark deck, and pass the screen around (4 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for double dates?",
+          "a": "Yes—this deck is specifically tuned for double dates (4 Players) with spicy after dark tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "clean-truth-or-dare-for-sleepover",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "safe",
+      "audience": "Late-Night Sleepovers",
+      "vibe": "Clean & Funny",
+      "players": "3–6 Players",
+      "title": "Clean & Funny Truth or Dare for Late-Night Sleepovers (Play Free Online)",
+      "h1": "Clean & Funny Truth or Dare for Late-Night Sleepovers",
+      "description": "Play clean & funny Truth or Dare for late-night sleepovers right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play clean & funny Truth or Dare for late-night sleepovers online?",
+          "a": "Open Velvet Party on one phone, pick the Clean & Funny deck, and pass the screen around (3–6 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for late-night sleepovers?",
+          "a": "Yes—this deck is specifically tuned for late-night sleepovers (3–6 Players) with clean & funny tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "flirty-truth-or-dare-for-sleepover",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "flirty",
+      "audience": "Late-Night Sleepovers",
+      "vibe": "Flirty & Playful",
+      "players": "3–6 Players",
+      "title": "Flirty & Playful Truth or Dare for Late-Night Sleepovers (Play Free Online)",
+      "h1": "Flirty & Playful Truth or Dare for Late-Night Sleepovers",
+      "description": "Play flirty & playful Truth or Dare for late-night sleepovers right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play flirty & playful Truth or Dare for late-night sleepovers online?",
+          "a": "Open Velvet Party on one phone, pick the Flirty & Playful deck, and pass the screen around (3–6 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for late-night sleepovers?",
+          "a": "Yes—this deck is specifically tuned for late-night sleepovers (3–6 Players) with flirty & playful tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "spicy-truth-or-dare-for-sleepover",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "afterDark",
+      "audience": "Late-Night Sleepovers",
+      "vibe": "Spicy After Dark",
+      "players": "3–6 Players",
+      "title": "Spicy After Dark Truth or Dare for Late-Night Sleepovers (Play Free Online)",
+      "h1": "Spicy After Dark Truth or Dare for Late-Night Sleepovers",
+      "description": "Play spicy after dark Truth or Dare for late-night sleepovers right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play spicy after dark Truth or Dare for late-night sleepovers online?",
+          "a": "Open Velvet Party on one phone, pick the Spicy After Dark deck, and pass the screen around (3–6 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for late-night sleepovers?",
+          "a": "Yes—this deck is specifically tuned for late-night sleepovers (3–6 Players) with spicy after dark tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "clean-truth-or-dare-for-road-trip",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "safe",
+      "audience": "Road Trips",
+      "vibe": "Clean & Funny",
+      "players": "2–5 Players",
+      "title": "Clean & Funny Truth or Dare for Road Trips (Play Free Online)",
+      "h1": "Clean & Funny Truth or Dare for Road Trips",
+      "description": "Play clean & funny Truth or Dare for road trips right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play clean & funny Truth or Dare for road trips online?",
+          "a": "Open Velvet Party on one phone, pick the Clean & Funny deck, and pass the screen around (2–5 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for road trips?",
+          "a": "Yes—this deck is specifically tuned for road trips (2–5 Players) with clean & funny tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "flirty-truth-or-dare-for-road-trip",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "flirty",
+      "audience": "Road Trips",
+      "vibe": "Flirty & Playful",
+      "players": "2–5 Players",
+      "title": "Flirty & Playful Truth or Dare for Road Trips (Play Free Online)",
+      "h1": "Flirty & Playful Truth or Dare for Road Trips",
+      "description": "Play flirty & playful Truth or Dare for road trips right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play flirty & playful Truth or Dare for road trips online?",
+          "a": "Open Velvet Party on one phone, pick the Flirty & Playful deck, and pass the screen around (2–5 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for road trips?",
+          "a": "Yes—this deck is specifically tuned for road trips (2–5 Players) with flirty & playful tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "spicy-truth-or-dare-for-road-trip",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "afterDark",
+      "audience": "Road Trips",
+      "vibe": "Spicy After Dark",
+      "players": "2–5 Players",
+      "title": "Spicy After Dark Truth or Dare for Road Trips (Play Free Online)",
+      "h1": "Spicy After Dark Truth or Dare for Road Trips",
+      "description": "Play spicy after dark Truth or Dare for road trips right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play spicy after dark Truth or Dare for road trips online?",
+          "a": "Open Velvet Party on one phone, pick the Spicy After Dark deck, and pass the screen around (2–5 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for road trips?",
+          "a": "Yes—this deck is specifically tuned for road trips (2–5 Players) with spicy after dark tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "clean-truth-or-dare-for-bachelorette",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "safe",
+      "audience": "Bachelorette Parties",
+      "vibe": "Clean & Funny",
+      "players": "4–10 Players",
+      "title": "Clean & Funny Truth or Dare for Bachelorette Parties (Play Free Online)",
+      "h1": "Clean & Funny Truth or Dare for Bachelorette Parties",
+      "description": "Play clean & funny Truth or Dare for bachelorette parties right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play clean & funny Truth or Dare for bachelorette parties online?",
+          "a": "Open Velvet Party on one phone, pick the Clean & Funny deck, and pass the screen around (4–10 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for bachelorette parties?",
+          "a": "Yes—this deck is specifically tuned for bachelorette parties (4–10 Players) with clean & funny tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "flirty-truth-or-dare-for-bachelorette",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "flirty",
+      "audience": "Bachelorette Parties",
+      "vibe": "Flirty & Playful",
+      "players": "4–10 Players",
+      "title": "Flirty & Playful Truth or Dare for Bachelorette Parties (Play Free Online)",
+      "h1": "Flirty & Playful Truth or Dare for Bachelorette Parties",
+      "description": "Play flirty & playful Truth or Dare for bachelorette parties right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play flirty & playful Truth or Dare for bachelorette parties online?",
+          "a": "Open Velvet Party on one phone, pick the Flirty & Playful deck, and pass the screen around (4–10 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for bachelorette parties?",
+          "a": "Yes—this deck is specifically tuned for bachelorette parties (4–10 Players) with flirty & playful tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "spicy-truth-or-dare-for-bachelorette",
+      "gameId": "truth-or-dare",
+      "defaultIntensity": "afterDark",
+      "audience": "Bachelorette Parties",
+      "vibe": "Spicy After Dark",
+      "players": "4–10 Players",
+      "title": "Spicy After Dark Truth or Dare for Bachelorette Parties (Play Free Online)",
+      "h1": "Spicy After Dark Truth or Dare for Bachelorette Parties",
+      "description": "Play spicy after dark Truth or Dare for bachelorette parties right in your mobile browser. No app download, no login—just pass one phone and draw sealed cards.",
+      "faqs": [
+        {
+          "q": "How do you play spicy after dark Truth or Dare for bachelorette parties online?",
+          "a": "Open Velvet Party on one phone, pick the Spicy After Dark deck, and pass the screen around (4–10 Players). Each player draws a sealed Truth or Dare, earns chips for completing prompts, or spends a Reroll chip to skip."
+        },
+        {
+          "q": "Do we need to download an app or create an account?",
+          "a": "No. Velvet Party is a mobile-first web game with zero download and zero login required. One host can optionally unlock the 48-hour After Dark Party Pass ($2.99) for the whole room."
+        },
+        {
+          "q": "Is this game suitable for bachelorette parties?",
+          "a": "Yes—this deck is specifically tuned for bachelorette parties (4–10 Players) with spicy after dark tension while staying fun and consensual."
+        }
+      ]
+    },
+    {
+      "slug": "what-if-i-texted-my-ex-generator",
+      "gameId": "what-if",
+      "defaultIntensity": "afterDark",
+      "audience": "Texting Your Ex",
+      "vibe": "After Dark",
+      "players": "1–4 Players",
+      "title": "What If? Texting Your Ex — Parallel Life Story Gacha (Free Online)",
+      "h1": "What If? Texting Your Ex",
+      "description": "Spin N, R, SR, and SSR alternate-timeline endings for \"What if I sent that 2 AM text to my ex?\". Instant browser story gacha with Daylight and After Dark channels—no download needed.",
+      "faqs": [
+        {
+          "q": "How does the What If? Texting Your Ex parallel life generator work?",
+          "a": "Type your reckless 'What if...' prompt (like \"What if I sent that 2 AM text to my ex?\"), choose Daylight or After Dark mode, and spin for a rare N, R, SR, or SSR alternate-timeline ending."
+        },
+        {
+          "q": "Can couples or friends play What If? together?",
+          "a": "Yes! Take turns typing secret 'What if...' scenarios on one phone and reacting to the SSR endings together."
+        },
+        {
+          "q": "Is What If? Parallel Life free to play?",
+          "a": "Yes, you can spin immediately in your browser with no login. Optional Reroll chips and the $2.99 48-hour Party Pass unlock unlimited After Dark spins."
+        }
+      ]
+    },
+    {
+      "slug": "what-if-crush-confession-game",
+      "gameId": "what-if",
+      "defaultIntensity": "afterDark",
+      "audience": "Confessing to Your Crush",
+      "vibe": "After Dark",
+      "players": "1–4 Players",
+      "title": "What If? Confessing to Your Crush — Parallel Life Story Gacha (Free Online)",
+      "h1": "What If? Confessing to Your Crush",
+      "description": "Spin N, R, SR, and SSR alternate-timeline endings for \"What if I finally confessed to my crush tonight?\". Instant browser story gacha with Daylight and After Dark channels—no download needed.",
+      "faqs": [
+        {
+          "q": "How does the What If? Confessing to Your Crush parallel life generator work?",
+          "a": "Type your reckless 'What if...' prompt (like \"What if I finally confessed to my crush tonight?\"), choose Daylight or After Dark mode, and spin for a rare N, R, SR, or SSR alternate-timeline ending."
+        },
+        {
+          "q": "Can couples or friends play What If? together?",
+          "a": "Yes! Take turns typing secret 'What if...' scenarios on one phone and reacting to the SSR endings together."
+        },
+        {
+          "q": "Is What If? Parallel Life free to play?",
+          "a": "Yes, you can spin immediately in your browser with no login. Optional Reroll chips and the $2.99 48-hour Party Pass unlock unlimited After Dark spins."
+        }
+      ]
+    },
+    {
+      "slug": "what-if-situationship-ending-generator",
+      "gameId": "what-if",
+      "defaultIntensity": "afterDark",
+      "audience": "Situationship Plot Twist",
+      "vibe": "After Dark",
+      "players": "1–4 Players",
+      "title": "What If? Situationship Plot Twist — Parallel Life Story Gacha (Free Online)",
+      "h1": "What If? Situationship Plot Twist",
+      "description": "Spin N, R, SR, and SSR alternate-timeline endings for \"What if my situationship actually caught feelings?\". Instant browser story gacha with Daylight and After Dark channels—no download needed.",
+      "faqs": [
+        {
+          "q": "How does the What If? Situationship Plot Twist parallel life generator work?",
+          "a": "Type your reckless 'What if...' prompt (like \"What if my situationship actually caught feelings?\"), choose Daylight or After Dark mode, and spin for a rare N, R, SR, or SSR alternate-timeline ending."
+        },
+        {
+          "q": "Can couples or friends play What If? together?",
+          "a": "Yes! Take turns typing secret 'What if...' scenarios on one phone and reacting to the SSR endings together."
+        },
+        {
+          "q": "Is What If? Parallel Life free to play?",
+          "a": "Yes, you can spin immediately in your browser with no login. Optional Reroll chips and the $2.99 48-hour Party Pass unlock unlimited After Dark spins."
+        }
+      ]
+    },
+    {
+      "slug": "what-if-elevator-kiss-story-game",
+      "gameId": "what-if",
+      "defaultIntensity": "afterDark",
+      "audience": "Midnight Elevator Moment",
+      "vibe": "After Dark",
+      "players": "1–4 Players",
+      "title": "What If? Midnight Elevator Moment — Parallel Life Story Gacha (Free Online)",
+      "h1": "What If? Midnight Elevator Moment",
+      "description": "Spin N, R, SR, and SSR alternate-timeline endings for \"What if we kissed in the elevator?\". Instant browser story gacha with Daylight and After Dark channels—no download needed.",
+      "faqs": [
+        {
+          "q": "How does the What If? Midnight Elevator Moment parallel life generator work?",
+          "a": "Type your reckless 'What if...' prompt (like \"What if we kissed in the elevator?\"), choose Daylight or After Dark mode, and spin for a rare N, R, SR, or SSR alternate-timeline ending."
+        },
+        {
+          "q": "Can couples or friends play What If? together?",
+          "a": "Yes! Take turns typing secret 'What if...' scenarios on one phone and reacting to the SSR endings together."
+        },
+        {
+          "q": "Is What If? Parallel Life free to play?",
+          "a": "Yes, you can spin immediately in your browser with no login. Optional Reroll chips and the $2.99 48-hour Party Pass unlock unlimited After Dark spins."
+        }
+      ]
+    },
+    {
+      "slug": "what-if-i-quit-my-job-monday",
+      "gameId": "what-if",
+      "defaultIntensity": "day",
+      "audience": "Quitting Your Job on Monday",
+      "vibe": "Daylight",
+      "players": "1–4 Players",
+      "title": "What If? Quitting Your Job on Monday — Parallel Life Story Gacha (Free Online)",
+      "h1": "What If? Quitting Your Job on Monday",
+      "description": "Spin N, R, SR, and SSR alternate-timeline endings for \"What if I quit my job on Monday morning?\". Instant browser story gacha with Daylight and After Dark channels—no download needed.",
+      "faqs": [
+        {
+          "q": "How does the What If? Quitting Your Job on Monday parallel life generator work?",
+          "a": "Type your reckless 'What if...' prompt (like \"What if I quit my job on Monday morning?\"), choose Daylight or After Dark mode, and spin for a rare N, R, SR, or SSR alternate-timeline ending."
+        },
+        {
+          "q": "Can couples or friends play What If? together?",
+          "a": "Yes! Take turns typing secret 'What if...' scenarios on one phone and reacting to the SSR endings together."
+        },
+        {
+          "q": "Is What If? Parallel Life free to play?",
+          "a": "Yes, you can spin immediately in your browser with no login. Optional Reroll chips and the $2.99 48-hour Party Pass unlock unlimited After Dark spins."
+        }
+      ]
+    },
+    {
+      "slug": "what-if-i-moved-to-paris-alone",
+      "gameId": "what-if",
+      "defaultIntensity": "day",
+      "audience": "Moving Abroad Overnight",
+      "vibe": "Daylight",
+      "players": "1–4 Players",
+      "title": "What If? Moving Abroad Overnight — Parallel Life Story Gacha (Free Online)",
+      "h1": "What If? Moving Abroad Overnight",
+      "description": "Spin N, R, SR, and SSR alternate-timeline endings for \"What if I booked a one-way flight to Paris?\". Instant browser story gacha with Daylight and After Dark channels—no download needed.",
+      "faqs": [
+        {
+          "q": "How does the What If? Moving Abroad Overnight parallel life generator work?",
+          "a": "Type your reckless 'What if...' prompt (like \"What if I booked a one-way flight to Paris?\"), choose Daylight or After Dark mode, and spin for a rare N, R, SR, or SSR alternate-timeline ending."
+        },
+        {
+          "q": "Can couples or friends play What If? together?",
+          "a": "Yes! Take turns typing secret 'What if...' scenarios on one phone and reacting to the SSR endings together."
+        },
+        {
+          "q": "Is What If? Parallel Life free to play?",
+          "a": "Yes, you can spin immediately in your browser with no login. Optional Reroll chips and the $2.99 48-hour Party Pass unlock unlimited After Dark spins."
+        }
+      ]
+    },
+    {
+      "slug": "what-if-bar-by-the-sea-story",
+      "gameId": "what-if",
+      "defaultIntensity": "afterDark",
+      "audience": "Opening a Bar by the Sea",
+      "vibe": "After Dark",
+      "players": "1–4 Players",
+      "title": "What If? Opening a Bar by the Sea — Parallel Life Story Gacha (Free Online)",
+      "h1": "What If? Opening a Bar by the Sea",
+      "description": "Spin N, R, SR, and SSR alternate-timeline endings for \"What if I opened a late-night cocktail bar by the sea?\". Instant browser story gacha with Daylight and After Dark channels—no download needed.",
+      "faqs": [
+        {
+          "q": "How does the What If? Opening a Bar by the Sea parallel life generator work?",
+          "a": "Type your reckless 'What if...' prompt (like \"What if I opened a late-night cocktail bar by the sea?\"), choose Daylight or After Dark mode, and spin for a rare N, R, SR, or SSR alternate-timeline ending."
+        },
+        {
+          "q": "Can couples or friends play What If? together?",
+          "a": "Yes! Take turns typing secret 'What if...' scenarios on one phone and reacting to the SSR endings together."
+        },
+        {
+          "q": "Is What If? Parallel Life free to play?",
+          "a": "Yes, you can spin immediately in your browser with no login. Optional Reroll chips and the $2.99 48-hour Party Pass unlock unlimited After Dark spins."
+        }
+      ]
+    },
+    {
+      "slug": "what-if-couples-alternate-timeline",
+      "gameId": "what-if",
+      "defaultIntensity": "afterDark",
+      "audience": "Couples Alternate Timeline",
+      "vibe": "After Dark",
+      "players": "1–4 Players",
+      "title": "What If? Couples Alternate Timeline — Parallel Life Story Gacha (Free Online)",
+      "h1": "What If? Couples Alternate Timeline",
+      "description": "Spin N, R, SR, and SSR alternate-timeline endings for \"What if we had met five years earlier?\". Instant browser story gacha with Daylight and After Dark channels—no download needed.",
+      "faqs": [
+        {
+          "q": "How does the What If? Couples Alternate Timeline parallel life generator work?",
+          "a": "Type your reckless 'What if...' prompt (like \"What if we had met five years earlier?\"), choose Daylight or After Dark mode, and spin for a rare N, R, SR, or SSR alternate-timeline ending."
+        },
+        {
+          "q": "Can couples or friends play What If? together?",
+          "a": "Yes! Take turns typing secret 'What if...' scenarios on one phone and reacting to the SSR endings together."
+        },
+        {
+          "q": "Is What If? Parallel Life free to play?",
+          "a": "Yes, you can spin immediately in your browser with no login. Optional Reroll chips and the $2.99 48-hour Party Pass unlock unlimited After Dark spins."
+        }
+      ]
+    },
+    {
+      "slug": "what-if-late-night-thoughts-game",
+      "gameId": "what-if",
+      "defaultIntensity": "afterDark",
+      "audience": "3 AM Overthinking Gacha",
+      "vibe": "After Dark",
+      "players": "1–4 Players",
+      "title": "What If? 3 AM Overthinking Gacha — Parallel Life Story Gacha (Free Online)",
+      "h1": "What If? 3 AM Overthinking Gacha",
+      "description": "Spin N, R, SR, and SSR alternate-timeline endings for \"What if I didn't play it safe tonight?\". Instant browser story gacha with Daylight and After Dark channels—no download needed.",
+      "faqs": [
+        {
+          "q": "How does the What If? 3 AM Overthinking Gacha parallel life generator work?",
+          "a": "Type your reckless 'What if...' prompt (like \"What if I didn't play it safe tonight?\"), choose Daylight or After Dark mode, and spin for a rare N, R, SR, or SSR alternate-timeline ending."
+        },
+        {
+          "q": "Can couples or friends play What If? together?",
+          "a": "Yes! Take turns typing secret 'What if...' scenarios on one phone and reacting to the SSR endings together."
+        },
+        {
+          "q": "Is What If? Parallel Life free to play?",
+          "a": "Yes, you can spin immediately in your browser with no login. Optional Reroll chips and the $2.99 48-hour Party Pass unlock unlimited After Dark spins."
+        }
+      ]
+    },
+    {
+      "slug": "what-if-office-rival-romance-game",
+      "gameId": "what-if",
+      "defaultIntensity": "afterDark",
+      "audience": "Office Rival Plot Twist",
+      "vibe": "After Dark",
+      "players": "1–4 Players",
+      "title": "What If? Office Rival Plot Twist — Parallel Life Story Gacha (Free Online)",
+      "h1": "What If? Office Rival Plot Twist",
+      "description": "Spin N, R, SR, and SSR alternate-timeline endings for \"What if my office rival asked me to dinner?\". Instant browser story gacha with Daylight and After Dark channels—no download needed.",
+      "faqs": [
+        {
+          "q": "How does the What If? Office Rival Plot Twist parallel life generator work?",
+          "a": "Type your reckless 'What if...' prompt (like \"What if my office rival asked me to dinner?\"), choose Daylight or After Dark mode, and spin for a rare N, R, SR, or SSR alternate-timeline ending."
+        },
+        {
+          "q": "Can couples or friends play What If? together?",
+          "a": "Yes! Take turns typing secret 'What if...' scenarios on one phone and reacting to the SSR endings together."
+        },
+        {
+          "q": "Is What If? Parallel Life free to play?",
+          "a": "Yes, you can spin immediately in your browser with no login. Optional Reroll chips and the $2.99 48-hour Party Pass unlock unlimited After Dark spins."
+        }
+      ]
+    },
+    {
+      "slug": "what-if-reunion-in-the-rain-game",
+      "gameId": "what-if",
+      "defaultIntensity": "afterDark",
+      "audience": "Rainy Reunion Story",
+      "vibe": "After Dark",
+      "players": "1–4 Players",
+      "title": "What If? Rainy Reunion Story — Parallel Life Story Gacha (Free Online)",
+      "h1": "What If? Rainy Reunion Story",
+      "description": "Spin N, R, SR, and SSR alternate-timeline endings for \"What if we ran into each other in the rain?\". Instant browser story gacha with Daylight and After Dark channels—no download needed.",
+      "faqs": [
+        {
+          "q": "How does the What If? Rainy Reunion Story parallel life generator work?",
+          "a": "Type your reckless 'What if...' prompt (like \"What if we ran into each other in the rain?\"), choose Daylight or After Dark mode, and spin for a rare N, R, SR, or SSR alternate-timeline ending."
+        },
+        {
+          "q": "Can couples or friends play What If? together?",
+          "a": "Yes! Take turns typing secret 'What if...' scenarios on one phone and reacting to the SSR endings together."
+        },
+        {
+          "q": "Is What If? Parallel Life free to play?",
+          "a": "Yes, you can spin immediately in your browser with no login. Optional Reroll chips and the $2.99 48-hour Party Pass unlock unlimited After Dark spins."
+        }
+      ]
+    },
+    {
+      "slug": "what-if-winning-the-lottery-story",
+      "gameId": "what-if",
+      "defaultIntensity": "day",
+      "audience": "Sudden Windfall Fantasy",
+      "vibe": "Daylight",
+      "players": "1–4 Players",
+      "title": "What If? Sudden Windfall Fantasy — Parallel Life Story Gacha (Free Online)",
+      "h1": "What If? Sudden Windfall Fantasy",
+      "description": "Spin N, R, SR, and SSR alternate-timeline endings for \"What if I woke up with ten million dollars?\". Instant browser story gacha with Daylight and After Dark channels—no download needed.",
+      "faqs": [
+        {
+          "q": "How does the What If? Sudden Windfall Fantasy parallel life generator work?",
+          "a": "Type your reckless 'What if...' prompt (like \"What if I woke up with ten million dollars?\"), choose Daylight or After Dark mode, and spin for a rare N, R, SR, or SSR alternate-timeline ending."
+        },
+        {
+          "q": "Can couples or friends play What If? together?",
+          "a": "Yes! Take turns typing secret 'What if...' scenarios on one phone and reacting to the SSR endings together."
+        },
+        {
+          "q": "Is What If? Parallel Life free to play?",
+          "a": "Yes, you can spin immediately in your browser with no login. Optional Reroll chips and the $2.99 48-hour Party Pass unlock unlimited After Dark spins."
+        }
+      ]
+    },
+    {
+      "slug": "what-if-viral-overnight-story",
+      "gameId": "what-if",
+      "defaultIntensity": "day",
+      "audience": "Going Viral Overnight",
+      "vibe": "Daylight",
+      "players": "1–4 Players",
+      "title": "What If? Going Viral Overnight — Parallel Life Story Gacha (Free Online)",
+      "h1": "What If? Going Viral Overnight",
+      "description": "Spin N, R, SR, and SSR alternate-timeline endings for \"What if my random song went viral overnight?\". Instant browser story gacha with Daylight and After Dark channels—no download needed.",
+      "faqs": [
+        {
+          "q": "How does the What If? Going Viral Overnight parallel life generator work?",
+          "a": "Type your reckless 'What if...' prompt (like \"What if my random song went viral overnight?\"), choose Daylight or After Dark mode, and spin for a rare N, R, SR, or SSR alternate-timeline ending."
+        },
+        {
+          "q": "Can couples or friends play What If? together?",
+          "a": "Yes! Take turns typing secret 'What if...' scenarios on one phone and reacting to the SSR endings together."
+        },
+        {
+          "q": "Is What If? Parallel Life free to play?",
+          "a": "Yes, you can spin immediately in your browser with no login. Optional Reroll chips and the $2.99 48-hour Party Pass unlock unlimited After Dark spins."
+        }
+      ]
+    },
+    {
+      "slug": "what-if-long-distance-visit-surprise",
+      "gameId": "what-if",
+      "defaultIntensity": "afterDark",
+      "audience": "Long-Distance Surprise Visit",
+      "vibe": "After Dark",
+      "players": "1–4 Players",
+      "title": "What If? Long-Distance Surprise Visit — Parallel Life Story Gacha (Free Online)",
+      "h1": "What If? Long-Distance Surprise Visit",
+      "description": "Spin N, R, SR, and SSR alternate-timeline endings for \"What if I showed up at their door tonight?\". Instant browser story gacha with Daylight and After Dark channels—no download needed.",
+      "faqs": [
+        {
+          "q": "How does the What If? Long-Distance Surprise Visit parallel life generator work?",
+          "a": "Type your reckless 'What if...' prompt (like \"What if I showed up at their door tonight?\"), choose Daylight or After Dark mode, and spin for a rare N, R, SR, or SSR alternate-timeline ending."
+        },
+        {
+          "q": "Can couples or friends play What If? together?",
+          "a": "Yes! Take turns typing secret 'What if...' scenarios on one phone and reacting to the SSR endings together."
+        },
+        {
+          "q": "Is What If? Parallel Life free to play?",
+          "a": "Yes, you can spin immediately in your browser with no login. Optional Reroll chips and the $2.99 48-hour Party Pass unlock unlimited After Dark spins."
+        }
+      ]
+    },
+    {
+      "slug": "what-if-parallel-life-card-draw",
+      "gameId": "what-if",
+      "defaultIntensity": "day",
+      "audience": "Parallel Life SSR Card Draw",
+      "vibe": "Daylight",
+      "players": "1–4 Players",
+      "title": "What If? Parallel Life SSR Card Draw — Parallel Life Story Gacha (Free Online)",
+      "h1": "What If? Parallel Life SSR Card Draw",
+      "description": "Spin N, R, SR, and SSR alternate-timeline endings for \"What if I said yes to the wildest invitation?\". Instant browser story gacha with Daylight and After Dark channels—no download needed.",
+      "faqs": [
+        {
+          "q": "How does the What If? Parallel Life SSR Card Draw parallel life generator work?",
+          "a": "Type your reckless 'What if...' prompt (like \"What if I said yes to the wildest invitation?\"), choose Daylight or After Dark mode, and spin for a rare N, R, SR, or SSR alternate-timeline ending."
+        },
+        {
+          "q": "Can couples or friends play What If? together?",
+          "a": "Yes! Take turns typing secret 'What if...' scenarios on one phone and reacting to the SSR endings together."
+        },
+        {
+          "q": "Is What If? Parallel Life free to play?",
+          "a": "Yes, you can spin immediately in your browser with no login. Optional Reroll chips and the $2.99 48-hour Party Pass unlock unlimited After Dark spins."
+        }
+      ]
+    },
+    {
+      "slug": "situationship-red-flag-test-online",
+      "gameId": "red-flag-meter",
+      "defaultMode": "situationship",
+      "audience": "Situationship Red Flag Test",
+      "vibe": "Funny & Spicy",
+      "players": "2–6 Players",
+      "title": "Situationship Red Flag Test — Free Online Party Game (No Download)",
+      "h1": "Situationship Red Flag Test",
+      "description": "Play Situationship Red Flag Test online with 2–6 players. Vote Green Flag vs. Red Flag, roast your situationship, and spill harmless tea—zero app download required.",
+      "faqs": [
+        {
+          "q": "How do you play Situationship Red Flag Test online?",
+          "a": "Read each prompt out loud, count to three, and vote Green Flag or Red Flag (or point to the guiltiest person in the room). Works instantly on one phone for 2–6 Players."
+        },
+        {
+          "q": "Is Situationship Red Flag Test good for breaking the ice at a party?",
+          "a": "Yes—short, relatable dating and friend-group prompts spark instant debates and laughs within 30 seconds."
+        },
+        {
+          "q": "How do we unlock more spicy roast cards?",
+          "a": "Share with 1 friend to unlock 5 extra prompts free, or grab the $2.99 48-hour Party Pass (or $9.99 Studio All-Access) for unlimited rounds."
+        }
+      ]
+    },
+    {
+      "slug": "dating-app-red-flag-game",
+      "gameId": "red-flag-meter",
+      "defaultMode": "situationship",
+      "audience": "Dating App Red Flag Game",
+      "vibe": "Funny & Spicy",
+      "players": "2–8 Players",
+      "title": "Dating App Red Flag Game — Free Online Party Game (No Download)",
+      "h1": "Dating App Red Flag Game",
+      "description": "Play Dating App Red Flag Game online with 2–8 players. Vote Green Flag vs. Red Flag, roast your situationship, and spill harmless tea—zero app download required.",
+      "faqs": [
+        {
+          "q": "How do you play Dating App Red Flag Game online?",
+          "a": "Read each prompt out loud, count to three, and vote Green Flag or Red Flag (or point to the guiltiest person in the room). Works instantly on one phone for 2–8 Players."
+        },
+        {
+          "q": "Is Dating App Red Flag Game good for breaking the ice at a party?",
+          "a": "Yes—short, relatable dating and friend-group prompts spark instant debates and laughs within 30 seconds."
+        },
+        {
+          "q": "How do we unlock more spicy roast cards?",
+          "a": "Share with 1 friend to unlock 5 extra prompts free, or grab the $2.99 48-hour Party Pass (or $9.99 Studio All-Access) for unlimited rounds."
+        }
+      ]
+    },
+    {
+      "slug": "first-date-red-flag-or-green-flag",
+      "gameId": "red-flag-meter",
+      "defaultMode": "situationship",
+      "audience": "First Date Red Flag vs Green Flag",
+      "vibe": "Funny & Spicy",
+      "players": "2 Players",
+      "title": "First Date Red Flag vs Green Flag — Free Online Party Game (No Download)",
+      "h1": "First Date Red Flag vs Green Flag",
+      "description": "Play First Date Red Flag vs Green Flag online with 2 players. Vote Green Flag vs. Red Flag, roast your situationship, and spill harmless tea—zero app download required.",
+      "faqs": [
+        {
+          "q": "How do you play First Date Red Flag vs Green Flag online?",
+          "a": "Read each prompt out loud, count to three, and vote Green Flag or Red Flag (or point to the guiltiest person in the room). Works instantly on one phone for 2 Players."
+        },
+        {
+          "q": "Is First Date Red Flag vs Green Flag good for breaking the ice at a party?",
+          "a": "Yes—short, relatable dating and friend-group prompts spark instant debates and laughs within 30 seconds."
+        },
+        {
+          "q": "How do we unlock more spicy roast cards?",
+          "a": "Share with 1 friend to unlock 5 extra prompts free, or grab the $2.99 48-hour Party Pass (or $9.99 Studio All-Access) for unlimited rounds."
+        }
+      ]
+    },
+    {
+      "slug": "texting-habits-red-flag-meter",
+      "gameId": "red-flag-meter",
+      "defaultMode": "situationship",
+      "audience": "Texting Habits Red Flag Meter",
+      "vibe": "Funny & Spicy",
+      "players": "2–8 Players",
+      "title": "Texting Habits Red Flag Meter — Free Online Party Game (No Download)",
+      "h1": "Texting Habits Red Flag Meter",
+      "description": "Play Texting Habits Red Flag Meter online with 2–8 players. Vote Green Flag vs. Red Flag, roast your situationship, and spill harmless tea—zero app download required.",
+      "faqs": [
+        {
+          "q": "How do you play Texting Habits Red Flag Meter online?",
+          "a": "Read each prompt out loud, count to three, and vote Green Flag or Red Flag (or point to the guiltiest person in the room). Works instantly on one phone for 2–8 Players."
+        },
+        {
+          "q": "Is Texting Habits Red Flag Meter good for breaking the ice at a party?",
+          "a": "Yes—short, relatable dating and friend-group prompts spark instant debates and laughs within 30 seconds."
+        },
+        {
+          "q": "How do we unlock more spicy roast cards?",
+          "a": "Share with 1 friend to unlock 5 extra prompts free, or grab the $2.99 48-hour Party Pass (or $9.99 Studio All-Access) for unlimited rounds."
+        }
+      ]
+    },
+    {
+      "slug": "unhinged-situationship-party-game",
+      "gameId": "red-flag-meter",
+      "defaultMode": "situationship",
+      "audience": "Unhinged Situationship Party Game",
+      "vibe": "Funny & Spicy",
+      "players": "3–8 Players",
+      "title": "Unhinged Situationship Party Game — Free Online Party Game (No Download)",
+      "h1": "Unhinged Situationship Party Game",
+      "description": "Play Unhinged Situationship Party Game online with 3–8 players. Vote Green Flag vs. Red Flag, roast your situationship, and spill harmless tea—zero app download required.",
+      "faqs": [
+        {
+          "q": "How do you play Unhinged Situationship Party Game online?",
+          "a": "Read each prompt out loud, count to three, and vote Green Flag or Red Flag (or point to the guiltiest person in the room). Works instantly on one phone for 3–8 Players."
+        },
+        {
+          "q": "Is Unhinged Situationship Party Game good for breaking the ice at a party?",
+          "a": "Yes—short, relatable dating and friend-group prompts spark instant debates and laughs within 30 seconds."
+        },
+        {
+          "q": "How do we unlock more spicy roast cards?",
+          "a": "Share with 1 friend to unlock 5 extra prompts free, or grab the $2.99 48-hour Party Pass (or $9.99 Studio All-Access) for unlimited rounds."
+        }
+      ]
+    },
+    {
+      "slug": "couple-roast-who-is-most-likely",
+      "gameId": "red-flag-meter",
+      "defaultMode": "coupleRoast",
+      "audience": "Couple Roast: Who's Most Likely To",
+      "vibe": "Funny & Spicy",
+      "players": "2 Players",
+      "title": "Couple Roast: Who's Most Likely To — Free Online Party Game (No Download)",
+      "h1": "Couple Roast: Who's Most Likely To",
+      "description": "Play Couple Roast: Who's Most Likely To online with 2 players. Vote Green Flag vs. Red Flag, roast your situationship, and spill harmless tea—zero app download required.",
+      "faqs": [
+        {
+          "q": "How do you play Couple Roast: Who's Most Likely To online?",
+          "a": "Read each prompt out loud, count to three, and vote Green Flag or Red Flag (or point to the guiltiest person in the room). Works instantly on one phone for 2 Players."
+        },
+        {
+          "q": "Is Couple Roast: Who's Most Likely To good for breaking the ice at a party?",
+          "a": "Yes—short, relatable dating and friend-group prompts spark instant debates and laughs within 30 seconds."
+        },
+        {
+          "q": "How do we unlock more spicy roast cards?",
+          "a": "Share with 1 friend to unlock 5 extra prompts free, or grab the $2.99 48-hour Party Pass (or $9.99 Studio All-Access) for unlimited rounds."
+        }
+      ]
+    },
+    {
+      "slug": "funny-couples-argument-game",
+      "gameId": "red-flag-meter",
+      "defaultMode": "coupleRoast",
+      "audience": "Funny Couples Debate Game",
+      "vibe": "Funny & Spicy",
+      "players": "2 Players",
+      "title": "Funny Couples Debate Game — Free Online Party Game (No Download)",
+      "h1": "Funny Couples Debate Game",
+      "description": "Play Funny Couples Debate Game online with 2 players. Vote Green Flag vs. Red Flag, roast your situationship, and spill harmless tea—zero app download required.",
+      "faqs": [
+        {
+          "q": "How do you play Funny Couples Debate Game online?",
+          "a": "Read each prompt out loud, count to three, and vote Green Flag or Red Flag (or point to the guiltiest person in the room). Works instantly on one phone for 2 Players."
+        },
+        {
+          "q": "Is Funny Couples Debate Game good for breaking the ice at a party?",
+          "a": "Yes—short, relatable dating and friend-group prompts spark instant debates and laughs within 30 seconds."
+        },
+        {
+          "q": "How do we unlock more spicy roast cards?",
+          "a": "Share with 1 friend to unlock 5 extra prompts free, or grab the $2.99 48-hour Party Pass (or $9.99 Studio All-Access) for unlimited rounds."
+        }
+      ]
+    },
+    {
+      "slug": "long-distance-couple-roast-game",
+      "gameId": "red-flag-meter",
+      "defaultMode": "coupleRoast",
+      "audience": "Long-Distance Couple Roast",
+      "vibe": "Funny & Spicy",
+      "players": "2 Players (Video Call)",
+      "title": "Long-Distance Couple Roast — Free Online Party Game (No Download)",
+      "h1": "Long-Distance Couple Roast",
+      "description": "Play Long-Distance Couple Roast online with 2 players (video call). Vote Green Flag vs. Red Flag, roast your situationship, and spill harmless tea—zero app download required.",
+      "faqs": [
+        {
+          "q": "How do you play Long-Distance Couple Roast online?",
+          "a": "Read each prompt out loud, count to three, and vote Green Flag or Red Flag (or point to the guiltiest person in the room). Works instantly on one phone for 2 Players (Video Call)."
+        },
+        {
+          "q": "Is Long-Distance Couple Roast good for breaking the ice at a party?",
+          "a": "Yes—short, relatable dating and friend-group prompts spark instant debates and laughs within 30 seconds."
+        },
+        {
+          "q": "How do we unlock more spicy roast cards?",
+          "a": "Share with 1 friend to unlock 5 extra prompts free, or grab the $2.99 48-hour Party Pass (or $9.99 Studio All-Access) for unlimited rounds."
+        }
+      ]
+    },
+    {
+      "slug": "date-night-red-flag-card-game",
+      "gameId": "red-flag-meter",
+      "defaultMode": "coupleRoast",
+      "audience": "Date Night Red Flag Card Game",
+      "vibe": "Funny & Spicy",
+      "players": "2 Players",
+      "title": "Date Night Red Flag Card Game — Free Online Party Game (No Download)",
+      "h1": "Date Night Red Flag Card Game",
+      "description": "Play Date Night Red Flag Card Game online with 2 players. Vote Green Flag vs. Red Flag, roast your situationship, and spill harmless tea—zero app download required.",
+      "faqs": [
+        {
+          "q": "How do you play Date Night Red Flag Card Game online?",
+          "a": "Read each prompt out loud, count to three, and vote Green Flag or Red Flag (or point to the guiltiest person in the room). Works instantly on one phone for 2 Players."
+        },
+        {
+          "q": "Is Date Night Red Flag Card Game good for breaking the ice at a party?",
+          "a": "Yes—short, relatable dating and friend-group prompts spark instant debates and laughs within 30 seconds."
+        },
+        {
+          "q": "How do we unlock more spicy roast cards?",
+          "a": "Share with 1 friend to unlock 5 extra prompts free, or grab the $2.99 48-hour Party Pass (or $9.99 Studio All-Access) for unlimited rounds."
+        }
+      ]
+    },
+    {
+      "slug": "anniversary-roast-questions-game",
+      "gameId": "red-flag-meter",
+      "defaultMode": "coupleRoast",
+      "audience": "Anniversary Couple Roast Game",
+      "vibe": "Funny & Spicy",
+      "players": "2 Players",
+      "title": "Anniversary Couple Roast Game — Free Online Party Game (No Download)",
+      "h1": "Anniversary Couple Roast Game",
+      "description": "Play Anniversary Couple Roast Game online with 2 players. Vote Green Flag vs. Red Flag, roast your situationship, and spill harmless tea—zero app download required.",
+      "faqs": [
+        {
+          "q": "How do you play Anniversary Couple Roast Game online?",
+          "a": "Read each prompt out loud, count to three, and vote Green Flag or Red Flag (or point to the guiltiest person in the room). Works instantly on one phone for 2 Players."
+        },
+        {
+          "q": "Is Anniversary Couple Roast Game good for breaking the ice at a party?",
+          "a": "Yes—short, relatable dating and friend-group prompts spark instant debates and laughs within 30 seconds."
+        },
+        {
+          "q": "How do we unlock more spicy roast cards?",
+          "a": "Share with 1 friend to unlock 5 extra prompts free, or grab the $2.99 48-hour Party Pass (or $9.99 Studio All-Access) for unlimited rounds."
+        }
+      ]
+    },
+    {
+      "slug": "best-friend-group-roast-game",
+      "gameId": "red-flag-meter",
+      "defaultMode": "friendGroup",
+      "audience": "Best Friend Group Roast Game",
+      "vibe": "Funny & Spicy",
+      "players": "3–8 Players",
+      "title": "Best Friend Group Roast Game — Free Online Party Game (No Download)",
+      "h1": "Best Friend Group Roast Game",
+      "description": "Play Best Friend Group Roast Game online with 3–8 players. Vote Green Flag vs. Red Flag, roast your situationship, and spill harmless tea—zero app download required.",
+      "faqs": [
+        {
+          "q": "How do you play Best Friend Group Roast Game online?",
+          "a": "Read each prompt out loud, count to three, and vote Green Flag or Red Flag (or point to the guiltiest person in the room). Works instantly on one phone for 3–8 Players."
+        },
+        {
+          "q": "Is Best Friend Group Roast Game good for breaking the ice at a party?",
+          "a": "Yes—short, relatable dating and friend-group prompts spark instant debates and laughs within 30 seconds."
+        },
+        {
+          "q": "How do we unlock more spicy roast cards?",
+          "a": "Share with 1 friend to unlock 5 extra prompts free, or grab the $2.99 48-hour Party Pass (or $9.99 Studio All-Access) for unlimited rounds."
+        }
+      ]
+    },
+    {
+      "slug": "college-pregame-red-flag-game",
+      "gameId": "red-flag-meter",
+      "defaultMode": "friendGroup",
+      "audience": "College Pregame Red Flag Game",
+      "vibe": "Funny & Spicy",
+      "players": "4–10 Players",
+      "title": "College Pregame Red Flag Game — Free Online Party Game (No Download)",
+      "h1": "College Pregame Red Flag Game",
+      "description": "Play College Pregame Red Flag Game online with 4–10 players. Vote Green Flag vs. Red Flag, roast your situationship, and spill harmless tea—zero app download required.",
+      "faqs": [
+        {
+          "q": "How do you play College Pregame Red Flag Game online?",
+          "a": "Read each prompt out loud, count to three, and vote Green Flag or Red Flag (or point to the guiltiest person in the room). Works instantly on one phone for 4–10 Players."
+        },
+        {
+          "q": "Is College Pregame Red Flag Game good for breaking the ice at a party?",
+          "a": "Yes—short, relatable dating and friend-group prompts spark instant debates and laughs within 30 seconds."
+        },
+        {
+          "q": "How do we unlock more spicy roast cards?",
+          "a": "Share with 1 friend to unlock 5 extra prompts free, or grab the $2.99 48-hour Party Pass (or $9.99 Studio All-Access) for unlimited rounds."
+        }
+      ]
+    },
+    {
+      "slug": "girls-night-tea-spilling-game",
+      "gameId": "red-flag-meter",
+      "defaultMode": "friendGroup",
+      "audience": "Girls' Night Tea-Spilling Game",
+      "vibe": "Funny & Spicy",
+      "players": "3–8 Players",
+      "title": "Girls' Night Tea-Spilling Game — Free Online Party Game (No Download)",
+      "h1": "Girls' Night Tea-Spilling Game",
+      "description": "Play Girls' Night Tea-Spilling Game online with 3–8 players. Vote Green Flag vs. Red Flag, roast your situationship, and spill harmless tea—zero app download required.",
+      "faqs": [
+        {
+          "q": "How do you play Girls' Night Tea-Spilling Game online?",
+          "a": "Read each prompt out loud, count to three, and vote Green Flag or Red Flag (or point to the guiltiest person in the room). Works instantly on one phone for 3–8 Players."
+        },
+        {
+          "q": "Is Girls' Night Tea-Spilling Game good for breaking the ice at a party?",
+          "a": "Yes—short, relatable dating and friend-group prompts spark instant debates and laughs within 30 seconds."
+        },
+        {
+          "q": "How do we unlock more spicy roast cards?",
+          "a": "Share with 1 friend to unlock 5 extra prompts free, or grab the $2.99 48-hour Party Pass (or $9.99 Studio All-Access) for unlimited rounds."
+        }
+      ]
+    },
+    {
+      "slug": "house-party-point-on-three-game",
+      "gameId": "red-flag-meter",
+      "defaultMode": "friendGroup",
+      "audience": "House Party 'Point on 3' Roast",
+      "vibe": "Funny & Spicy",
+      "players": "4–10 Players",
+      "title": "House Party 'Point on 3' Roast — Free Online Party Game (No Download)",
+      "h1": "House Party 'Point on 3' Roast",
+      "description": "Play House Party 'Point on 3' Roast online with 4–10 players. Vote Green Flag vs. Red Flag, roast your situationship, and spill harmless tea—zero app download required.",
+      "faqs": [
+        {
+          "q": "How do you play House Party 'Point on 3' Roast online?",
+          "a": "Read each prompt out loud, count to three, and vote Green Flag or Red Flag (or point to the guiltiest person in the room). Works instantly on one phone for 4–10 Players."
+        },
+        {
+          "q": "Is House Party 'Point on 3' Roast good for breaking the ice at a party?",
+          "a": "Yes—short, relatable dating and friend-group prompts spark instant debates and laughs within 30 seconds."
+        },
+        {
+          "q": "How do we unlock more spicy roast cards?",
+          "a": "Share with 1 friend to unlock 5 extra prompts free, or grab the $2.99 48-hour Party Pass (or $9.99 Studio All-Access) for unlimited rounds."
+        }
+      ]
+    },
+    {
+      "slug": "bachelorette-red-flag-party-game",
+      "gameId": "red-flag-meter",
+      "defaultMode": "friendGroup",
+      "audience": "Bachelorette Red Flag Party Game",
+      "vibe": "Funny & Spicy",
+      "players": "4–10 Players",
+      "title": "Bachelorette Red Flag Party Game — Free Online Party Game (No Download)",
+      "h1": "Bachelorette Red Flag Party Game",
+      "description": "Play Bachelorette Red Flag Party Game online with 4–10 players. Vote Green Flag vs. Red Flag, roast your situationship, and spill harmless tea—zero app download required.",
+      "faqs": [
+        {
+          "q": "How do you play Bachelorette Red Flag Party Game online?",
+          "a": "Read each prompt out loud, count to three, and vote Green Flag or Red Flag (or point to the guiltiest person in the room). Works instantly on one phone for 4–10 Players."
+        },
+        {
+          "q": "Is Bachelorette Red Flag Party Game good for breaking the ice at a party?",
+          "a": "Yes—short, relatable dating and friend-group prompts spark instant debates and laughs within 30 seconds."
+        },
+        {
+          "q": "How do we unlock more spicy roast cards?",
+          "a": "Share with 1 friend to unlock 5 extra prompts free, or grab the $2.99 48-hour Party Pass (or $9.99 Studio All-Access) for unlimited rounds."
+        }
+      ]
+    }
+  ]
+}

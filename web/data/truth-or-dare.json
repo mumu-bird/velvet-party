@@ -1,0 +1,49 @@
+{
+  "gameId": "truth-or-dare",
+  "source": "Borrowed and expanded from Closer Velvet Vault (scripts/deck.js)",
+  "intensities": ["safe", "flirty", "afterDark"],
+  "decks": {
+    "safe": [
+      { "q": "What's the first thing you remember me wearing?", "dare": "Pick a color you'd like to see me wear and tell me where we're going.", "hint": "Coat check" },
+      { "q": "What did you get completely wrong about me at first?", "dare": "Give me your first impression in the voice of a nature documentary narrator.", "hint": "First glance" },
+      { "q": "Which little habit of mine would give me away in a crowd?", "dare": "Do your best impression of me telling a story. Everyone gets one guess.", "hint": "A familiar gesture" },
+      { "q": "What's the least glamorous thing you think we'd have fun doing together?", "dare": "Pitch a Sunday morning hangout on a ten-dollar budget.", "hint": "Loose change" },
+      { "q": "If we got stuck on a train for six hours, what would you finally ask me?", "dare": "Make up the story we'd tell the conductor about how we met.", "hint": "Window seat" },
+      { "q": "What song would you secretly hope I knew every word to?", "dare": "Hum the first few bars of a song you'd put on a playlist for me.", "hint": "Side B" },
+      { "q": "When did you first feel like you could be a little weird around me?", "dare": "Invent a ridiculous inside joke and explain it like we've had it for years.", "hint": "Private joke" },
+      { "q": "What's one small thing I've said that stuck with you?", "dare": "Give a sincere compliment about something I do when I think nobody's looking.", "hint": "In passing" },
+      { "q": "Which of your favorite places would you be a little nervous to show me?", "dare": "Walk us through your favorite neighborhood starting with the first thing you'd smell.", "hint": "Side street" },
+      { "q": "What would your best friend immediately want to know about me?", "dare": "Give the ten-second introduction you'd use for me at a crowded house party.", "hint": "Plus one" },
+      { "q": "What is the most unhinged harmless lie you told as a kid?", "dare": "Defend your most controversial food opinion for 20 seconds straight.", "hint": "Hot take" },
+      { "q": "Who in this room would survive the longest in a zombie apocalypse—and who goes first?", "dare": "Assign everyone in the room their exact role in a bank heist.", "hint": "Heist crew" }
+    ],
+    "flirty": [
+      { "q": "What's the most innocent thing I do that you find ridiculously attractive?", "dare": "Make the words 'Do you want the receipt?' sound like a smooth come-on.", "hint": "Small print" },
+      { "q": "Have you ever taken the long way home to get a few more minutes with someone here?", "dare": "We're at my door. Buy yourself another five minutes in one sentence.", "hint": "The long way" },
+      { "q": "If I texted 'Still up?' tonight, what would you hope came next?", "dare": "Say your reply out loud. Now give me the version you'd type and delete.", "hint": "Three dots" },
+      { "q": "When was the last time you got dressed with someone in this room in mind?", "dare": "Pick one thing I'm wearing that you'd steal and tell me when I'd get it back.", "hint": "Borrowed jacket" },
+      { "q": "What's something you've passed off as a joke that was 100% flirting?", "dare": "Deliver a terrible pickup line to the person on your left with a straight face.", "hint": "Half kidding" },
+      { "q": "If the lights went out right now, what would you say first?", "dare": "Close your eyes and describe one detail about my face from memory.", "hint": "Power cut" },
+      { "q": "Have you ever hoped a stranger would mistake us for a couple?", "dare": "A waiter just asked how long we've been together. Improvise our backstory.", "hint": "Table for two" },
+      { "q": "Which photo of me deserves a second look?", "dare": "Direct my next dating-profile photo—tell me exactly how to pose.", "hint": "Double take" },
+      { "q": "If someone here were flirting with you right now, how would you signal it's working?", "dare": "Give your best across-the-room look for three full seconds.", "hint": "Across the room" },
+      { "q": "What's a perfectly ordinary word you like hearing me say?", "dare": "Say my name the way you'd say it if we were keeping a secret.", "hint": "Under your breath" },
+      { "q": "What's the biggest green flag you've noticed about me tonight?", "dare": "Rate everyone's texting energy from 'leaves you on read' to 'double texts in 2 seconds'.", "hint": "Read receipts" },
+      { "q": "Have you ever stalked someone's Spotify playlist to figure out their vibe?", "dare": "Show the last song in your listening history and explain the emotional context.", "hint": "On repeat" }
+    ],
+    "afterDark": [
+      { "q": "If I asked to kiss you right now, what would your honest answer be?", "dare": "Show how you'd ask for a kiss using only your voice and tone.", "hint": "A breath away" },
+      { "q": "What would you be scared I'd say if you told me exactly what you wanted?", "dare": "Finish this out loud: 'I'd be a little less careful with you if...'", "hint": "Thin ice" },
+      { "q": "What's the closest you've come to making a move on someone here? What stopped you?", "dare": "Give our last goodbye a bolder ending in ten words or less.", "hint": "Almost" },
+      { "q": "If I brought someone else as my date tomorrow, what would you have to pretend?", "dare": "Give the one line you'd use to make me save you a dance.", "hint": "A second glass" },
+      { "q": "Which part of tonight would be hardest to explain to someone who thinks we're just friends?", "dare": "Tell the story of tonight like you're trying to convince a friend you're totally over me.", "hint": "Alibi" },
+      { "q": "If you woke up next to me, what's the first thing you'd want to hear?", "dare": "Deliver a sleepy five-second voice note out loud starting with 'Morning.'", "hint": "Daylight" },
+      { "q": "Which version of us do you think about when you can't sleep?", "dare": "Direct a five-second movie scene starring us. It's midnight and the rain just stopped.", "hint": "Ceiling shadows" },
+      { "q": "What's the boldest thing you've ever wanted to whisper to me in public?", "dare": "Say something completely polite in a tone that would get us both in trouble.", "hint": "Open secret" },
+      { "q": "What do you want me to do the next time we're alone?", "dare": "Invite me somewhere just for two—leave zero doubt it's a date.", "hint": "Behind the door" },
+      { "q": "If I said 'Stay,' what would you need to know before you said yes?", "dare": "Make 'I should probably go' sound like you're hoping I'll stop you.", "hint": "Keys in hand" },
+      { "q": "What's a secret you've kept from your best friend because you knew they'd judge you?", "dare": "Read the last unsent draft in your notes app or texts—or forfeit 1 chip.", "hint": "In drafts" },
+      { "q": "Who in your past still has a tiny piece of rent-free space in your head?", "dare": "Send a cryptic one-word text ('Thinking.') to someone—or spend a Reroll chip.", "hint": "Rent free" }
+    ]
+  }
+}

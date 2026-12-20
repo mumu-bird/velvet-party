@@ -1,0 +1,6 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "buildCommand": "node scripts/build.mjs",
+  "outputDirectory": "dist"
+}

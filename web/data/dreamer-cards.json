@@ -1,0 +1,111 @@
+{
+  "gameId": "what-if",
+  "source": "Borrowed directly from Closer Velvet Vault Dreamer TV (scripts/deck.js)",
+  "wishes": [
+    "What if I sent that text?",
+    "What if we kissed in the elevator?",
+    "What if I quit my job on Monday?",
+    "What if I opened a bar by the sea?",
+    "What if we met again in Paris?",
+    "What if I confessed to my situationship?"
+  ],
+  "ranks": ["N", "R", "SR", "SSR"],
+  "reels": [
+    {
+      "id": "text",
+      "pattern": "\\b(text(?:ed|ing)?|message[ds]?|dm(?:ed)?|call(?:ed)?|phone|reply|voicemail|letter|inbox|send|sent)\\b",
+      "day": [
+        ["Autocorrect", "You send it. Your phone changes 'miss you' to 'miso.' By the time you work up the nerve to explain, a soup recipe arrives, complete with a shopping list."],
+        ["Read Receipts", "Your phone rings. It's a radio producer. Apparently you've just confessed your feelings to the overnight request line, and six people have called in to dedicate a song to you."],
+        ["The Good China", "The reply is a photo of two places set for breakfast. You recognize the chipped blue plate. Someone has been keeping your side of the table free."],
+        ["Out of Drafts", "Years later, at your wedding, you finally compare timestamps. Your messages crossed in the air at the exact same second. Both of you had started with 'This is a terrible idea.'"]
+      ],
+      "night": [
+        ["Full Volume", "You call. Their voice comes through the car speakers, low and delighted. 'Tell me you're alone.' From the back seat, your best friend starts desperately trying to open the door."],
+        ["The Director's Cut", "They send back a voice note. Six seconds of rain, a laugh, then 'Come over.' A second recording arrives. 'That was supposed to sound a lot more casual.'"],
+        ["Typing…", "You watch the little dots appear and vanish for ten minutes. Finally the phone rings. 'I need to hear how you say the last part before I tell you where I am.'"],
+        ["Downstairs", "'I miss you' gets a single word back. 'Look.' Across the street, under the green awning, they're holding your favorite flowers and trying to put an umbrella away with one hand."]
+      ]
+    },
+    {
+      "id": "crush",
+      "pattern": "\\b(kiss(?:ed|ing)?|date[ds]?|dating|crush|love[ds]?|flirt(?:ed|ing)?|confess(?:ed)?|feelings|situationship|stay|tonight|elevator)\\b",
+      "day": [
+        ["Take Two", "You both lean in at exactly the wrong angle. A pair of glasses falls to the floor. By the time you find the missing lens, you've agreed to try again over dinner."],
+        ["The Witness", "A voice above you says, 'Finally.' You look up. The building's very talkative parrot has been following this whole thing from the second floor for months."],
+        ["Open Late", "You go looking for somewhere to sit and talk. Three diners, two slices of pie and one spectacular sunrise later, you're still trying to finish the same story."],
+        ["The Spare Key", "A year later you come home with two copies of the same key. You've both gone to the locksmith on the same afternoon, each planning a small surprise."]
+      ],
+      "night": [
+        ["Wrong Floor", "You finally ask. They say yes. The doors open, and there stands your entire friend group, cheering like you just won overtime."],
+        ["Going Up", "You ask if they're nervous. They hold up a hand to show you the tremor. The elevator announces the roof. Neither of you remembers pressing a button."],
+        ["Lipstick", "The first kiss is so careful you both laugh. Then they catch their reflection in the brass doors and ask, 'Would you mind doing the other side?'"],
+        ["All the Way Down", "'Can I kiss you?' you ask on the ninth floor. 'Yes,' they say on eight. By the lobby, they've forgotten why they were leaving. You ride all the way back up."]
+      ]
+    },
+    {
+      "id": "bar",
+      "pattern": "\\b(bar|cafe|restaurant|pub|island|beach|sea|ocean|coast|cocktail|bartender|bakery)\\b",
+      "day": [
+        ["Soft Opening", "Your first customer is a gull. It takes the entire sandwich, tips nothing and returns with fourteen friends. You close early to rethink outdoor seating."],
+        ["Local Currency", "The card reader breaks on opening day. By sunset you've traded lunch for a fishing lesson, a used piano and a lifelong supply of lemons."],
+        ["House Special", "A visiting critic orders the one thing you forgot to put on the menu. Her review brings a line down to the water."],
+        ["High Tide", "You buy the building at the end of your first summer. Ten years later, the ferry captain still cuts the engine as he passes so everyone can hear your piano player."]
+      ],
+      "night": [
+        ["Last Orders", "The stranger at the bar slips you a folded napkin and gives you an outrageous wink. Inside, in beautiful handwriting, are three corrections to your French menu."],
+        ["Salt Rim", "Every Friday they order two drinks and leave one untouched. Tonight you finally ask who the other one is for. They look at your apron. 'What time do you get off?'"],
+        ["Off the Menu", "After closing, you teach them to twist an orange peel over a flame. They get it right the first time. You both agree they need another lesson tomorrow."],
+        ["Private Party", "The last ferry pulls away. They turn over their ticket and show you yesterday's date. 'I've been missing that boat on purpose all week.' You flip the sign to closed."]
+      ]
+    },
+    {
+      "id": "ex",
+      "pattern": "\\b(again|ex|reunion|reconnect|second chance|back|rain|met|meet|miss|past|years? ago)\\b",
+      "day": [
+        ["A Familiar Face", "You wave across the platform. The stranger waves back. Your old flame, standing a few feet behind you, says, 'Do you still do that to everyone with curly hair?'"],
+        ["Lost Property", "You both turn up at the same lost property desk, each carrying half of an old photo booth strip. The clerk takes one look and goes on break."],
+        ["The Old Place", "The little cinema is still there. This time you buy the tickets, they get the popcorn, and you make it through the previews before someone starts laughing."],
+        ["Rain Check", "In the pocket of an old coat you find a rain check for dinner, signed in blue ink. They honor it that evening. The waiter brings you the same corner table."]
+      ],
+      "night": [
+        ["Bad Timing", "You spot them through the rain and rehearse a devastating opening line. What comes out is 'You still have my blender.'"],
+        ["Room Service", "You meet in the hotel lobby. Both of you have a speech ready. The pianist starts playing your song, badly, and you spend the first dance trying not to laugh."],
+        ["One Umbrella", "They step under your umbrella. 'I thought about you last night.' A long pause. 'I'm trying to decide how honest to be.'"],
+        ["A Clean Start", "'Let's pretend we've never met,' they say. You offer your hand. They give you their name, hold your gaze and immediately ask if you're seeing anyone."]
+      ]
+    },
+    {
+      "id": "career",
+      "pattern": "\\b(quit|boss|job|work|office|resign|career|startup|money|win|rich|lottery|fired)\\b",
+      "day": [
+        ["Exit Interview", "At last you tell your boss what you really think. There's a long silence. Then a tiny hand goes up on your screen. You've been on mute for eleven minutes."],
+        ["Hostile Takeover", "By Friday the company is yours. By Monday the office cat has been elected chair. Everyone takes a long lunch in a patch of sun."],
+        ["Out of Office", "Your first free Monday starts with a knock. Three former colleagues have brought coffee and enough advance orders to turn your spare room into a studio."],
+        ["Full Circle", "The offer comes in just before lunch. It's enough to give everyone who took a chance on you a year off. You make the calls yourself."]
+      ],
+      "night": [
+        ["Reply All", "You leave your number on a goodbye card meant for the one person you'll miss. By midnight you've had two dinner invitations and a very warm message from accounting."],
+        ["Noncompete", "On your last day, your office rival asks for a private meeting. They open a notebook. Under 'Things we can do now,' dinner is underlined twice."],
+        ["No Agenda", "The deal is done. Across the table, the person who used to argue with you for hours loosens their collar. 'How long do you think we can make dessert last?'"],
+        ["The Last Train", "You leave the office for good. The person who always took the late train with you finally admits they live in the opposite direction. Tonight you walk them home."]
+      ]
+    },
+    {
+      "id": "default",
+      "pattern": ".*",
+      "day": [
+        ["A Minor Detail", "It actually happens. You're halfway through your victory speech in the bathroom mirror when the door opens. You've been on the wrong floor of the hotel all morning."],
+        ["Tomorrow's Paper", "You wake up to find your name in the local paper, dated tomorrow. There's a photo of you looking delighted. You spend the day trying to find that particular hat."],
+        ["The First Try", "It goes so well you call the one person who said you could pull it off. They pick up on the first ring. You can hear champagne glasses clinking."],
+        ["Proof", "Years later you find the scrap of paper where you first wrote it down. You frame it above your desk. Every morning, the view beyond it is exactly what you pictured."]
+      ],
+      "night": [
+        ["Strike a Pose", "The moment finally arrives. You lean against the wall, cool as anything, and accidentally hit the light switch. Someone in the dark asks if that was part of the plan."],
+        ["The Invitation", "It happens on a Thursday. That night a folded note arrives with two seats circled on a theater map. In the margin, someone wrote 'I want the whole story.'"],
+        ["First to Know", "You call them with the news. There's a soft laugh at the other end. 'I was hoping I'd be the first person you told.'"],
+        ["After Midnight", "You get exactly what you wished for. Later, alone on the balcony, they ask if you have a second wish. This time you're brave enough to say their name."]
+      ]
+    }
+  ]
+}

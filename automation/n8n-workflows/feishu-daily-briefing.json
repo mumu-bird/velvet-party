@@ -1,0 +1,84 @@
+{
+  "name": "Velvet Party - 14-Day Kill-or-Scale Feishu Morning Briefing",
+  "nodes": [
+    {
+      "id": "cron-daily",
+      "name": "Daily 09:00 CST",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [200, 300],
+      "parameters": {
+        "rule": {
+          "interval": [{ "field": "cronExpression", "expression": "0 9 * * *" }]
+        }
+      }
+    },
+    {
+      "id": "posthog-query",
+      "name": "Query PostHog Funnel",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [440, 220],
+      "parameters": {
+        "url": "={{$env.POSTHOG_HOST || 'https://us.i.posthog.com'}}/api/projects/{{$env.POSTHOG_PROJECT_ID}}/events/?limit=100",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Authorization", "value": "=Bearer {{$env.POSTHOG_PERSONAL_API_KEY}}" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "paddle-orders",
+      "name": "Query Paddle Transactions (24h)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [440, 380],
+      "parameters": {
+        "url": "https://api.paddle.com/transactions?status=completed&per_page=50",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Authorization", "value": "=Bearer {{$env.PADDLE_API_KEY}}" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "classify-sac",
+      "name": "Classify S / A / C Tier",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [720, 300],
+      "parameters": {
+        "jsCode": "// Applies Spec 02 14-Day Kill-or-Scale rules\nconst txCount = ($items('Query Paddle Transactions (24h)')[0]?.json?.data || []).length;\nconst summary = `Yesterday completed Paddle orders: ${txCount}. Review full S/A/C breakdown in dashboard.`;\nreturn [{ json: { summary, txCount } }];"
+      }
+    },
+    {
+      "id": "feishu-briefing",
+      "name": "Push Morning Briefing to Feishu",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [960, 300],
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.FEISHU_WEBHOOK_URL}}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\"msg_type\": \"interactive\", \"card\": {\"header\": {\"title\": {\"tag\": \"plain_text\", \"content\": \"📊 拾迹创游海外矩阵 · 每日 14 天赛马早报\"}, \"template\": \"turquoise\"}, \"elements\": [{\"tag\": \"markdown\", \"content\": \"{{$json.summary}}\"}]}}"
+      }
+    }
+  ],
+  "connections": {
+    "Daily 09:00 CST": {
+      "main": [[
+        { "node": "Query PostHog Funnel", "type": "main", "index": 0 },
+        { "node": "Query Paddle Transactions (24h)", "type": "main", "index": 0 }
+      ]]
+    },
+    "Query PostHog Funnel": { "main": [[{ "node": "Classify S / A / C Tier", "type": "main", "index": 0 }]] },
+    "Query Paddle Transactions (24h)": { "main": [[{ "node": "Classify S / A / C Tier", "type": "main", "index": 0 }]] },
+    "Classify S / A / C Tier": { "main": [[{ "node": "Push Morning Briefing to Feishu", "type": "main", "index": 0 }]] }
+  }
+}
