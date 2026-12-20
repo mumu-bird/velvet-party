@@ -115,7 +115,12 @@ async function evalJs(cdp, expression) {
 
 async function goto(cdp, url) {
   await cdp.send("Page.navigate", { url });
-  await new Promise((r) => setTimeout(r, 1400));
+  for (let i = 0; i < 40; i += 1) {
+    await new Promise((r) => setTimeout(r, 250));
+    const ready = await evalJs(cdp, `document.readyState === "complete" && Boolean(window.VPMonetization)`);
+    if (ready) return;
+  }
+  throw new Error(`Timed out waiting for page load + VPMonetization on ${url}`);
 }
 
 async function runLiveBrowserAudit() {
