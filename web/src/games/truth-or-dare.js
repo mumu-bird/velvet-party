@@ -1,6 +1,5 @@
 /**
- * Game 1: Velvet Vault — Spicy Truth or Dare (Borrowed & upgraded from Closer 2F)
- * Supports Safe / Flirty / After Dark, Truth vs Dare toggle, Chips betting, Reroll token & 48h Party Pass.
+ * Game 1: Velvet Vault — Spicy Truth or Dare (100+ Prompts + Secret Vault + PNG Story Card)
  */
 (function initTruthOrDare() {
   const root = document.getElementById("vp-game-root");
@@ -9,14 +8,23 @@
   const data = window.VP_GAME_DATA;
   const defaultIntensity = root.dataset.defaultIntensity || "flirty";
   let intensity = data.decks[defaultIntensity] ? defaultIntensity : "flirty";
-  let mode = "truth"; // truth | dare
+  let mode = "truth";
   let chips = 3;
   let round = 0;
   let currentCard = null;
   const used = new Set();
 
+  function getPool() {
+    const base = data.decks[intensity] || data.decks.flirty;
+    const ent = window.VPMonetization.loadState();
+    if (intensity === "afterDark" && ent.bonusDeckUnlocked && Array.isArray(data.decks.secretVault)) {
+      return [...base, ...data.decks.secretVault];
+    }
+    return base;
+  }
+
   function pickCard() {
-    const pool = data.decks[intensity] || data.decks.flirty;
+    const pool = getPool();
     let candidates = pool.map((c, idx) => ({ ...c, key: `${intensity}:${idx}` })).filter((c) => !used.has(c.key));
     if (candidates.length === 0) {
       used.clear();
@@ -32,11 +40,12 @@
     const passActive = window.VPMonetization.hasFullPass();
     const text = currentCard ? (mode === "truth" ? currentCard.q : currentCard.dare) : "Tap Draw Card to start tonight's round.";
     const hint = currentCard ? `Clue: ${currentCard.hint}` : "No login required · Pass one phone around the table";
+    const totalCount = getPool().length;
 
     root.innerHTML = `
       <div class="vp-card vp-game-stage">
         <div class="vp-hud">
-          <span>Round <strong>#${round}</strong> · Chips: <strong>${chips}</strong></span>
+          <span>Round <strong>#${round}</strong> · Chips: <strong>${chips}</strong> · Deck: ${totalCount}</span>
           <span>${passActive ? '<span class="vp-badge">PARTY PASS ACTIVE</span>' : `Rerolls: <strong>${ent.rerollTokens}</strong>`}</span>
         </div>
 
@@ -58,9 +67,10 @@
         </div>
         <div class="vp-actions" style="margin-top:10px;">
           <button class="vp-btn vp-btn-ghost" data-act="reroll">Reroll Destiny</button>
-          <button class="vp-btn vp-btn-ghost" data-act="skip">Forfeit (-1 Chip)</button>
+          <button class="vp-btn vp-btn-ghost" data-act="save-card">📸 Save Story Card</button>
         </div>
-        <button class="vp-link-btn" data-act="unlock">${passActive ? "Share tonight's result with friends" : "Unlock After Dark + Unlimited Rerolls ($2.99 / 48h)"}</button>
+        <button class="vp-link-btn" data-act="skip">Forfeit round (-1 Chip)</button>
+        <button class="vp-link-btn" data-act="unlock">${passActive ? "Party Pass Unlocked · View Studio All-Access" : "Unlock After Dark + Unlimited Rerolls ($2.99 / 48h)"}</button>
       </div>
     `;
 
@@ -94,6 +104,15 @@
       }
       currentCard = pickCard();
       render();
+    });
+
+    root.querySelector("[data-act='save-card']").addEventListener("click", () => {
+      window.VPShareCard?.saveOrShare({
+        gameId: "truth-or-dare",
+        eyebrow: `${mode === "truth" ? "SEALED TRUTH" : "SEALED DARE"} · ${intensity}`,
+        headline: text,
+        subline: `Round #${round} · Would you answer or spend a Reroll chip?`
+      });
     });
 
     root.querySelector("[data-act='skip']").addEventListener("click", () => {

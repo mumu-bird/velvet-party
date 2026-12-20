@@ -30,9 +30,14 @@ async function runHttpAudit() {
     `${LIVE_BASE}/robots.txt`,
     `${LIVE_BASE}/manifest.json`,
     `${LIVE_BASE}/sw.js`,
+    `${LIVE_BASE}/terms/`,
+    `${LIVE_BASE}/privacy/`,
+    `${LIVE_BASE}/refund/`,
+    `${LIVE_BASE}/contact/`,
     `${LIVE_BASE}/assets/hub.css`,
     `${LIVE_BASE}/assets/telemetry.js`,
     `${LIVE_BASE}/assets/monetization.js`,
+    `${LIVE_BASE}/assets/share-card.js`,
     `${LIVE_BASE}/assets/truth-or-dare.js`,
     `${LIVE_BASE}/assets/what-if.js`,
     `${LIVE_BASE}/assets/couple-roast.js`
@@ -173,7 +178,7 @@ async function runLiveBrowserAudit() {
     assert.ok(hubInfo.switcherLinks >= 4, "Cross-game switcher missing on live Hub");
     console.log("  ✓ Live Hub (390x844 mobile): zero overflow, monetization + telemetry active");
 
-    // Test 2: Game 1 — Spicy Truth or Dare + Paywall + Party Pass + All-Access Upsell
+    // Test 2: Game 1 — Spicy Truth or Dare + PNG Story Card + Paywall + Party Pass + All-Access Upsell
     await goto(cdp, `${LIVE_BASE}/truth-or-dare/`);
     const todFlow = await evalJs(
       cdp,
@@ -184,6 +189,9 @@ async function runLiveBrowserAudit() {
         root.querySelector('[data-act="draw-dare"]').click();
         root.querySelector('[data-act="draw-truth"]').click();
         root.querySelector('[data-act="draw-dare"]').click();
+        // Verify 1080x1920 PNG Story Card Canvas renders cleanly
+        const cardCanvas = window.VPShareCard.renderCardCanvas({ eyebrow: 'TEST', headline: 'Live test', subline: 'ok' });
+        const pngOk = cardCanvas.width === 1080 && cardCanvas.height === 1920 && cardCanvas.toDataURL('image/png').startsWith('data:image/png;base64,');
         // Now at round 4, switch to After Dark -> should trigger paywall!
         root.querySelector('[data-intensity="afterDark"]').click();
         const modalOpened = Boolean(document.getElementById('vp-paywall-modal'));
@@ -192,6 +200,7 @@ async function runLiveBrowserAudit() {
         const upsellShown = Boolean(document.getElementById('vp-upsell-yes'));
         document.getElementById('vp-upsell-yes').click();
         return {
+          pngOk,
           modalOpened,
           upsellShown,
           hasFullPass: window.VPMonetization.hasFullPass(),
@@ -200,6 +209,7 @@ async function runLiveBrowserAudit() {
         };
       })()`
     );
+    assert.equal(todFlow.pngOk, true, "1080x1920 PNG Story Card canvas generation failed");
     assert.equal(todFlow.modalOpened, true, "Paywall did not open at After Dark round 4");
     assert.equal(todFlow.upsellShown, true, "Studio All-Access upsell modal did not appear after Party Pass");
     assert.equal(todFlow.hasFullPass, true, "Full pass entitlement not activated");

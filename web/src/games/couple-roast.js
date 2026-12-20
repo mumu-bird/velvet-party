@@ -1,6 +1,5 @@
 /**
- * Game 3: Red Flag Meter & Couple Roast (Spec 01)
- * Fast-paced pass-the-phone voting & situationship roast game.
+ * Game 3: Red Flag Meter & Couple Roast (60+ Prompts + PNG Story Card)
  */
 (function initRedFlag() {
   const root = document.getElementById("vp-game-root");
@@ -13,10 +12,18 @@
   let greenVotes = 0;
   let redVotes = 0;
   let card = null;
+  const used = new Set();
 
   function pick() {
     const list = data.prompts[mode] || data.prompts.situationship;
-    return list[Math.floor(Math.random() * list.length)];
+    let pool = list.map((c, i) => ({ ...c, key: `${mode}:${i}` })).filter((c) => !used.has(c.key));
+    if (pool.length === 0) {
+      used.clear();
+      pool = list.map((c, i) => ({ ...c, key: `${mode}:${i}` }));
+    }
+    const chosen = pool[Math.floor(Math.random() * pool.length)];
+    used.add(chosen.key);
+    return chosen;
   }
 
   function render() {
@@ -44,6 +51,9 @@
           <button class="vp-btn vp-btn-ghost" data-vote="green">🟢 Green Flag</button>
           <button class="vp-btn vp-btn-primary" data-vote="red">🚩 Red Flag</button>
         </div>
+        <div style="margin-top:10px;">
+          <button class="vp-btn vp-btn-ghost" data-act="save-card">📸 Save Verdict Card (PNG)</button>
+        </div>
         <button class="vp-link-btn" data-act="unlock">Unlock Unhinged Spicy Roast Pack ($2.99 / 48h)</button>
       </div>
     `;
@@ -68,6 +78,15 @@
           return;
         }
         advance(btn.dataset.vote);
+      });
+    });
+
+    root.querySelector("[data-act='save-card']").addEventListener("click", () => {
+      window.VPShareCard?.saveOrShare({
+        gameId: "red-flag-meter",
+        eyebrow: `RED FLAG METER · 🟢 ${greenVotes} / 🚩 ${redVotes}`,
+        headline: card.prompt,
+        subline: card.roast
       });
     });
 

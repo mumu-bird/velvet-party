@@ -1,0 +1,36 @@
+name: Zero-Server Growth Ops (Reddit Radar & Feishu Daily Briefing)
+
+on:
+  schedule:
+    # Daily 09:00 CST (01:00 UTC) -> Morning Briefing + Reddit Radar
+    - cron: "0 1 * * *"
+    # Every 4 hours -> Reddit Demand Radar
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+
+jobs:
+  ops-run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run Live Reddit Demand Radar
+        env:
+          SITE_URL: https://mumu-bird.github.io/velvet-party
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          COMPLIANT_LLM_API_KEY: ${{ secrets.COMPLIANT_LLM_API_KEY }}
+          COMPLIANT_LLM_BASE_URL: ${{ secrets.COMPLIANT_LLM_BASE_URL }}
+          COMPLIANT_LLM_MODEL: ${{ secrets.COMPLIANT_LLM_MODEL }}
+        run: node automation/scripts/reddit-radar.mjs
+
+      - name: Run 14-Day Kill-or-Scale Morning Briefing
+        if: github.event.schedule == '0 1 * * *' || github.event_name == 'workflow_dispatch'
+        env:
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          POSTHOG_PERSONAL_API_KEY: ${{ secrets.POSTHOG_PERSONAL_API_KEY }}
+          POSTHOG_PROJECT_ID: ${{ secrets.POSTHOG_PROJECT_ID }}
+          PADDLE_API_KEY: ${{ secrets.PADDLE_API_KEY }}
+        run: node automation/scripts/morning-briefing.mjs

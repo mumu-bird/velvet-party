@@ -6,7 +6,14 @@
   "paddle": {
     "environment": "sandbox",
     "clientToken": "",
-    "note": "Primary MoR (5% + $0.50 flat global). Lemon Squeezy sunsetting Mar 2027."
+    "priceIds": {
+      "party_pass_48h": "",
+      "order_bump_spicy": "",
+      "token_pack_5": "",
+      "studio_all_access_qtr": "",
+      "studio_all_access_yr": ""
+    },
+    "note": "Primary MoR (5% + $0.50 flat global). Fill clientToken + priceIds to switch from sandbox demo to live USD billing."
   },
   "posthog": {
     "apiKey": "",
@@ -38,7 +45,7 @@
     },
     "orderBump": {
       "sku": "order_bump_spicy",
-      "name": "Secret Vault Bonus Deck (+40 Unhinged Prompts)",
+      "name": "Secret Vault Bonus Deck (+24 Unhinged Prompts)",
       "price": 0.99,
       "currency": "USD",
       "pitch": "Bundle with your Party Pass for just +$0.99."
@@ -49,7 +56,7 @@
       "price": 9.99,
       "currency": "USD",
       "durationDays": 90,
-      "upsellDelta": 7.00,
+      "upsellDelta": 7.0,
       "pitch": "Unlock ALL Velvet Party games & future drops for 3 months."
     },
     "allAccessAnnual": {

@@ -1,9 +1,35 @@
 /**
- * 4-Tier Monetization Engine: Paddle MoR Adapter + Sandbox Checkout + Upsell + Share-to-Unlock (Spec 02)
+ * 4-Tier Monetization Engine: Paddle.js v2 Billing Adapter + Sandbox Fallback + Upsell + Share-to-Unlock
  * Enforces anti-gambling compliance (one-way entertainment tokens only) & fee-protection bundling.
  */
 (function initMonetization() {
   const ENTITLEMENT_KEY = "vp_entitlements_v1";
+  let paddleInitialized = false;
+  let pendingCheckoutCallback = null;
+
+  function getConfig() {
+    return window.VP_STUDIO_CONFIG || { paddle: {}, posthog: {} };
+  }
+
+  function ensurePaddleInit() {
+    const cfg = getConfig().paddle || {};
+    if (paddleInitialized || !window.Paddle || !cfg.clientToken) return false;
+    if (cfg.environment === "sandbox" && window.Paddle.Environment) {
+      window.Paddle.Environment.set("sandbox");
+    }
+    window.Paddle.Initialize({
+      token: cfg.clientToken,
+      eventCallback: (ev) => {
+        if (ev?.name === "checkout.completed" && pendingCheckoutCallback) {
+          const cb = pendingCheckoutCallback;
+          pendingCheckoutCallback = null;
+          cb(ev.data);
+        }
+      }
+    });
+    paddleInitialized = true;
+    return true;
+  }
 
   function loadState() {
     try {
@@ -100,6 +126,9 @@
     const existing = document.getElementById("vp-paywall-modal");
     if (existing) existing.remove();
 
+    const cfg = getConfig().paddle || {};
+    const isLivePaddle = Boolean(cfg.clientToken && cfg.priceIds?.party_pass_48h);
+
     const modal = document.createElement("div");
     modal.id = "vp-paywall-modal";
     modal.className = "vp-modal-backdrop";
@@ -108,7 +137,7 @@
         <button class="vp-modal-close" type="button" aria-label="Close">×</button>
         <div class="vp-eyebrow">NO LOGIN · HOST PAYS ONCE, EVERYONE PLAYS</div>
         <h2>Unlock After Dark Tonight</h2>
-        <p class="vp-muted">Skip the app store download. Unlock every spicy deck & unlimited Rerolls across the room.</p>
+        <p class="vp-muted">Skip the app store download. Unlock 100+ spicy prompts & unlimited Rerolls across the room.</p>
 
         <div class="vp-tier-card vp-tier-featured">
           <div class="vp-tier-head">
@@ -118,7 +147,7 @@
           <p class="vp-small">Full access for 48 hours. One phone, unlimited friends.</p>
           <label class="vp-bump">
             <input type="checkbox" id="vp-order-bump" checked>
-            <span><strong>+$0.99 Add-on:</strong> Secret Vault (+40 Unhinged Prompts)</span>
+            <span><strong>+$0.99 Add-on:</strong> Secret Vault (+24 Unhinged Prompts)</span>
           </label>
           <button class="vp-btn vp-btn-primary" data-buy="party_pass_48h">Unlock Party Pass</button>
         </div>
@@ -138,7 +167,7 @@
         </div>
 
         <button class="vp-link-btn" data-action="rewarded-ad">Or watch a 5s sponsor preview for +1 free Reroll</button>
-        <div class="vp-tiny">Secured by Paddle MoR (global VAT included). Digital entertainment pass — no cash value.</div>
+        <div class="vp-tiny">${isLivePaddle ? "Secured by Paddle MoR (global VAT included)." : "Sandbox preview checkout (connect Paddle clientToken in studio.json for live USD billing)."} Digital entertainment pass — no cash value.</div>
       </div>
     `;
 
@@ -156,15 +185,25 @@
         const amount = Number((basePrice + (bump ? 0.99 : 0)).toFixed(2));
         window.VPTelemetry?.track("checkout_started", { game_id: gameId, sku, amount_usd: amount, order_bump: bump });
 
-        // Production Paddle Billing hook if configured; otherwise instant sandbox completion + upsell test
-        if (window.Paddle && window.VP_PADDLE_TOKEN) {
+        const paddlePriceId = cfg.priceIds?.[sku];
+        if (paddlePriceId && ensurePaddleInit()) {
+          const items = [{ priceId: paddlePriceId, quantity: 1 }];
+          if (bump && cfg.priceIds?.order_bump_spicy) {
+            items.push({ priceId: cfg.priceIds.order_bump_spicy, quantity: 1 });
+          }
+          pendingCheckoutCallback = () => {
+            completePurchase({ sku, amount, orderBump: bump, isUpsell: sku === "studio_all_access_qtr", gameId });
+            close();
+            if (typeof onUnlocked === "function") onUnlocked();
+          };
           window.Paddle.Checkout.open({
-            items: [{ priceId: sku, quantity: 1 }],
-            customData: { game_id: gameId, anon_id: window.VPTelemetry?.getAnonId() }
+            items,
+            customData: { game_id: gameId, anon_id: window.VPTelemetry?.getAnonId(), sku, order_bump: bump }
           });
           return;
         }
 
+        // Sandbox demo completion + All-Access upsell flow
         completePurchase({ sku, amount, orderBump: bump, isUpsell: sku === "studio_all_access_qtr", gameId });
         if (sku === "party_pass_48h") {
           showAllAccessUpsell(modal, gameId, onUnlocked);

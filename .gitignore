@@ -1,5 +1,7 @@
 web/dist/
 automation/slideshow-factory/output/
 automation/scripts/latest-feishu-briefing.json
+automation/scripts/latest-reddit-leads.json
 .DS_Store
 node_modules/
+automation/node_modules/

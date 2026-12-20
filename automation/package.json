@@ -1,0 +1,18 @@
+{
+  "name": "velvet-party-automation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "End-to-end AI Slideshow (PNG) + 9:16 H.264 MP4 Video Factory, Live Reddit Radar, and Feishu Morning Briefing",
+  "scripts": {
+    "video": "node slideshow-factory/generate_slides.mjs",
+    "hooks": "node scripts/generate-hooks-llm.mjs",
+    "publish:dry": "node scripts/publish-social.mjs --dry-run",
+    "reddit": "node scripts/reddit-radar.mjs",
+    "briefing": "node scripts/morning-briefing.mjs",
+    "geo": "node scripts/geo-audit.mjs"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0"
+  }
+}

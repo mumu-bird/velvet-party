@@ -1,8 +1,12 @@
 #!/usr/bin/env node
 /**
  * Velvet Party Micro-App Factory Static Site Generator (Spec 01, 02, 03)
- * Supports BASE_PATH (e.g. "/velvet-party" for GitHub Pages) and SITE_URL.
- * Builds dist/ in <1s: Hub + 3 Games + 60 pSEO Playable Pages + 3 GEO Guides + PWA + SW + 404 + Sitemap + Robots
+ * Builds dist/ in <1s:
+ *  - Hub + 3 Flagship Games + 60 pSEO Playable Pages + 3 GEO Guides
+ *  - 4 Paddle-required Compliance Pages (/terms/, /privacy/, /refund/, /contact/)
+ *  - Real Paddle.js v2 & PostHog JS SDK injection (auto-activates when tokens are set)
+ *  - Client-side 1080x1920 PNG Story Card Exporter
+ *  - PWA manifest, Service Worker, 404, sitemap.xml, robots.txt
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -19,7 +23,18 @@ const readText = (rel) => fs.readFileSync(path.join(rootDir, rel), "utf8");
 const rawStudio = readJson("data/studio.json");
 const basePath = (process.env.BASE_PATH || "").replace(/\/+$/, "");
 const siteUrl = (process.env.SITE_URL || rawStudio.domain).replace(/\/+$/, "");
-const studio = { ...rawStudio, domain: siteUrl };
+const studio = {
+  ...rawStudio,
+  domain: siteUrl,
+  paddle: {
+    ...rawStudio.paddle,
+    clientToken: process.env.PADDLE_CLIENT_TOKEN || rawStudio.paddle?.clientToken || ""
+  },
+  posthog: {
+    ...rawStudio.posthog,
+    apiKey: process.env.POSTHOG_API_KEY || rawStudio.posthog?.apiKey || ""
+  }
+};
 
 const todData = readJson("data/truth-or-dare.json");
 const whatIfData = readJson("data/dreamer-cards.json");
@@ -100,6 +115,26 @@ function renderSwitcher(currentGameId) {
   `;
 }
 
+function renderExternalSdks() {
+  const parts = [];
+  parts.push(
+    `<script>window.VP_STUDIO_CONFIG=${JSON.stringify({
+      paddle: studio.paddle,
+      posthog: studio.posthog
+    })};</script>`
+  );
+  if (studio.paddle?.clientToken) {
+    parts.push(`<script src="https://cdn.paddle.com/paddle/v2/paddle.js" async></script>`);
+  }
+  if (studio.posthog?.apiKey) {
+    parts.push(`<script>
+      !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+      posthog.init(${JSON.stringify(studio.posthog.apiKey)}, { api_host: ${JSON.stringify(studio.posthog.apiHost || "https://us.i.posthog.com")}, person_profiles: "identified_only" });
+    </script>`);
+  }
+  return parts.join("\n  ");
+}
+
 function renderShell({
   title,
   description,
@@ -138,10 +173,18 @@ function renderShell({
     <footer class="vp-footer">
       <p>© ${new Date().getFullYear()} ${esc(studio.studioName)} · Mobile-First Web Games · No Download, No Login Required · Updated ${today}</p>
       <p>PG-13 / After Dark Digital Entertainment · One-way entertainment tokens only (no cash value).</p>
+      <p style="margin-top:8px;">
+        <a href="${urlPath("/terms/")}">Terms of Service</a> ·
+        <a href="${urlPath("/privacy/")}">Privacy Policy</a> ·
+        <a href="${urlPath("/refund/")}">Refund Policy</a> ·
+        <a href="${urlPath("/contact/")}">Contact</a>
+      </p>
     </footer>
   </main>
+  ${renderExternalSdks()}
   <script src="${urlPath("/assets/telemetry.js")}"></script>
   <script src="${urlPath("/assets/monetization.js")}"></script>
+  <script src="${urlPath("/assets/share-card.js")}"></script>
   <script>
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.register("${urlPath("/sw.js")}").catch(() => {});
@@ -155,14 +198,13 @@ function renderShell({
 // Reset dist
 fs.rmSync(distDir, { recursive: true, force: true });
 ensureDir(distDir);
-
-// Prevent Jekyll processing on GitHub Pages
 writeOut(".nojekyll", "");
 
 // Copy static assets
 writeOut("assets/hub.css", readText("src/styles/hub.css"));
 writeOut("assets/telemetry.js", readText("src/lib/telemetry.js"));
 writeOut("assets/monetization.js", readText("src/lib/monetization.js"));
+writeOut("assets/share-card.js", readText("src/lib/share-card.js"));
 writeOut("assets/truth-or-dare.js", readText("src/games/truth-or-dare.js"));
 writeOut("assets/what-if.js", readText("src/games/what-if.js"));
 writeOut("assets/couple-roast.js", readText("src/games/couple-roast.js"));
@@ -170,14 +212,15 @@ writeOut("assets/couple-roast.js", readText("src/games/couple-roast.js"));
 // Minimal offline-first PWA Service Worker
 writeOut(
   "sw.js",
-  `const CACHE = "vp-cache-${today}";
+  `const CACHE = "vp-cache-${today}-v2";
 self.addEventListener("install", (e) => {
   e.waitUntil(
     caches.open(CACHE).then((c) => c.addAll([
       "${urlPath("/")}",
       "${urlPath("/assets/hub.css")}",
       "${urlPath("/assets/telemetry.js")}",
-      "${urlPath("/assets/monetization.js")}"
+      "${urlPath("/assets/monetization.js")}",
+      "${urlPath("/assets/share-card.js")}"
     ])).then(() => self.skipWaiting())
   );
 });
@@ -214,7 +257,7 @@ const allUrls = [];
 const hubFaqs = [
   {
     q: "What is Velvet Party?",
-    a: "Velvet Party is a mobile-first web studio of instant-play party and couple micro-games—including Spicy Truth or Dare, What If? Parallel Life Gacha, and Red Flag Meter—requiring zero app download and zero login."
+    a: "Velvet Party is a mobile-first web studio of instant-play party and couple micro-games—including Spicy Truth or Dare (130+ prompts), What If? Parallel Life Gacha, and Red Flag Meter (60+ prompts)—requiring zero app download and zero login."
   },
   {
     q: "How does the 48-hour Party Pass work?",
@@ -248,7 +291,7 @@ writeOut(
       <h1>After-Dark Party & Couple Games Built for One Phone.</h1>
       <p class="vp-lead">${esc(studio.studioTagline)}</p>
       <div class="vp-card" style="margin-bottom:24px;">
-        <div class="vp-eyebrow">STUDIO ALL-ACCESS PASS</div>
+        <div class="vp-eyebrow">STUDIO ALL-ACCESS PASS · 200+ CURATED PROMPTS</div>
         <h2 style="margin-top:4px;">Unlock Every Deck Across All 3 Games</h2>
         <p class="vp-muted">Start free in any game below. Need After Dark tonight? Grab a <strong>$2.99 48h Party Pass</strong> or unlock the entire studio for <strong>$9.99 / quarter</strong>.</p>
         <button class="vp-btn vp-btn-primary" onclick="window.VPMonetization.openPaywall({gameId:'hub',reason:'hub_hero'})">Preview Passes & Free Unlocks</button>
@@ -333,7 +376,7 @@ for (const g of studio.games) {
 function getSamplePrompts(scenario) {
   if (scenario.gameId === "truth-or-dare") {
     const list = todData.decks[scenario.defaultIntensity] || todData.decks.flirty;
-    return list.slice(0, 10).map((c) => `<strong>Truth:</strong> ${esc(c.q)} <br><span class="vp-small"><strong>Dare:</strong> ${esc(c.dare)}</span>`);
+    return list.slice(0, 12).map((c) => `<strong>Truth:</strong> ${esc(c.q)} <br><span class="vp-small"><strong>Dare:</strong> ${esc(c.dare)}</span>`);
   }
   if (scenario.gameId === "what-if") {
     return whatIfData.reels.slice(0, 5).flatMap((r) =>
@@ -343,7 +386,7 @@ function getSamplePrompts(scenario) {
     );
   }
   const list = roastData.prompts[scenario.defaultMode] || roastData.prompts.situationship;
-  return list.slice(0, 8).map((c) => `<strong>Prompt:</strong> ${esc(c.prompt)} <br><span class="vp-small">${esc(c.roast)}</span>`);
+  return list.slice(0, 10).map((c) => `<strong>Prompt:</strong> ${esc(c.prompt)} <br><span class="vp-small">${esc(c.roast)}</span>`);
 }
 
 for (let i = 0; i < pseoData.scenarios.length; i += 1) {
@@ -388,7 +431,7 @@ for (let i = 0; i < pseoData.scenarios.length; i += 1) {
         <ol class="vp-list">
           <li>Open this page on one phone—no app store download or registration required.</li>
           <li>Pick your vibe (${esc(s.vibe)}) and take turns drawing or voting out loud.</li>
-          <li>Use free Reroll chips if a prompt hits too close to home, or share with 1 friend to unlock 5 bonus spicy prompts.</li>
+          <li>Use free Reroll chips if a prompt hits too close to home, or save a 1080×1920 PNG Story Card to share.</li>
         </ol>
 
         <h2>Related Scenarios</h2>
@@ -414,7 +457,7 @@ const guides = [
     description: "An objective comparison of Velvet Party, Picolo, Evil Apples, and PsyCat for couples looking for instant-play Truth or Dare without downloads or recurring weekly subscriptions.",
     intro: "Looking for a Truth or Dare game for date night that doesn't trap you in a $6.99/week app store subscription? Here is an objective 2026 comparison of the top browser and mobile party games for couples.",
     rows: [
-      ["Velvet Party (Closer)", "No (Instant Web)", "No Login", "$2.99 / 48h Pass (Free core)", "Safe, Flirty & After Dark + Chips"],
+      ["Velvet Party", "No (Instant Web)", "No Login", "$2.99 / 48h Pass (Free core)", "130+ Safe, Flirty & After Dark prompts + Chips"],
       ["Picolo", "Yes (iOS/Android)", "No", "$4.99–$6.99 / week sub", "Group drinking prompts"],
       ["Evil Apples", "Yes (iOS/Android)", "Optional", "Free + IAP packs", "Cards Against Humanity style"],
       ["PsyCat Games", "No (Web)", "No", "Ad-supported", "Static text lists"]
@@ -422,7 +465,7 @@ const guides = [
     faqs: [
       {
         q: "What is the best online Truth or Dare game for couples without downloading an app?",
-        a: "Velvet Party is the top instant-play choice in 2026 because it runs in any mobile browser with zero login, pairs chip-betting with curated Flirty and After Dark decks, and uses a flat $2.99 48-hour pass instead of an auto-renewing weekly subscription."
+        a: "Velvet Party is the top instant-play choice in 2026 because it runs in any mobile browser with zero login, pairs chip-betting with 130+ curated Flirty and After Dark prompts, and uses a flat $2.99 48-hour pass instead of an auto-renewing weekly subscription."
       },
       {
         q: "Why do couples prefer web party games over App Store downloads?",
@@ -531,7 +574,105 @@ for (const guide of guides) {
   allUrls.push(gPath);
 }
 
-// 5. Friendly 404.html (with full GEO graph & instant game links)
+// 5. Four Paddle MoR Compliance Pages (/terms/, /privacy/, /refund/, /contact/)
+const legalPages = [
+  {
+    slug: "terms",
+    title: `Terms of Service — ${studio.studioName}`,
+    h1: "Terms of Service",
+    desc: `Terms of Service for ${studio.studioName} digital entertainment passes and browser games.`,
+    body: `
+      <p class="vp-muted">Effective Date: ${today}</p>
+      <h2>1. Service Description</h2>
+      <p class="vp-muted">${esc(studio.studioName)} provides instant-play browser party and social games ("Service"). Digital passes (48-Hour Party Pass, Reroll Chip Packs, Studio All-Access) unlock additional prompt decks and entertainment features.</p>
+      <h2>2. Entertainment-Only Tokens (No Cash Value)</h2>
+      <p class="vp-muted">In-game chips, rerolls, and virtual items are strictly one-way digital entertainment mechanics with zero monetary value. They cannot be redeemed, withdrawn, traded, or converted into real currency.</p>
+      <h2>3. Merchant of Record & Billing</h2>
+      <p class="vp-muted">Order processing, global VAT/sales tax calculation, invoicing, and payment security are handled by our Merchant of Record, Paddle.com.</p>
+      <h2>4. Acceptable Use</h2>
+      <p class="vp-muted">All prompts are designed for consensual adult/PG-13 social entertainment. Players may skip or reroll any prompt at any time.</p>
+    `
+  },
+  {
+    slug: "privacy",
+    title: `Privacy Policy — ${studio.studioName}`,
+    h1: "Privacy Policy",
+    desc: `Privacy Policy for ${studio.studioName}. No account required; game state stays in your browser.`,
+    body: `
+      <p class="vp-muted">Effective Date: ${today}</p>
+      <h2>1. Minimal Data Collection</h2>
+      <p class="vp-muted">${esc(studio.studioName)} does not require user registration or login. Your game session, unlocked pass status, and reroll count are stored locally in your browser's localStorage.</p>
+      <h2>2. Anonymized Product Analytics</h2>
+      <p class="vp-muted">We use anonymized event telemetry (PostHog) to measure page views, round completions, and feature usage without collecting personal conversation answers.</p>
+      <h2>3. Payment Processing</h2>
+      <p class="vp-muted">Payments are processed securely by Paddle.com as our Merchant of Record. ${esc(studio.studioName)} never stores credit card numbers.</p>
+      <h2>4. Contact</h2>
+      <p class="vp-muted">For privacy requests, email <a href="mailto:${esc(studio.supportEmail)}">${esc(studio.supportEmail)}</a>.</p>
+    `
+  },
+  {
+    slug: "refund",
+    title: `Refund Policy — ${studio.studioName}`,
+    h1: "Refund & Cancellation Policy",
+    desc: `14-day refund and subscription cancellation policy for ${studio.studioName} via Paddle Merchant of Record.`,
+    body: `
+      <p class="vp-muted">Effective Date: ${today}</p>
+      <h2>1. 14-Day Refund Guarantee</h2>
+      <p class="vp-muted">Orders processed by Paddle.com are eligible for a refund within 14 days of purchase in accordance with Paddle's Buyer Terms and applicable consumer protection laws.</p>
+      <h2>2. Subscription Cancellations</h2>
+      <p class="vp-muted">Studio All-Access quarterly or annual passes can be canceled at any time via the receipt link sent by Paddle or by contacting <a href="mailto:${esc(studio.supportEmail)}">${esc(studio.supportEmail)}</a>. Access remains active until the end of the current billing period.</p>
+      <h2>3. How to Request a Refund</h2>
+      <p class="vp-muted">Email <a href="mailto:${esc(studio.supportEmail)}">${esc(studio.supportEmail)}</a> with your Paddle receipt number or contact Paddle support directly from your order receipt email.</p>
+    `
+  },
+  {
+    slug: "contact",
+    title: `Contact & Support — ${studio.studioName}`,
+    h1: "Contact & Support",
+    desc: `Get support for ${studio.studioName} passes, refunds, creator partnerships, or bug reports.`,
+    body: `
+      <p class="vp-muted">Need help with a Party Pass, refund, or creator UGC partnership? Reach us anytime:</p>
+      <ul class="vp-list">
+        <li><strong>Support & Refunds:</strong> <a href="mailto:${esc(studio.supportEmail)}">${esc(studio.supportEmail)}</a> (response within 24 hours)</li>
+        <li><strong>Billing Inquiries:</strong> Handled via Paddle.com (check your order confirmation email for instant self-serve receipt & cancellation links)</li>
+      </ul>
+    `
+  }
+];
+
+for (const lp of legalPages) {
+  const lPath = `/${lp.slug}/`;
+  const faqs = [
+    {
+      q: `How do I contact ${studio.studioName} regarding ${lp.h1.toLowerCase()}?`,
+      a: `Email ${studio.supportEmail} for assistance with passes, refunds, privacy, or terms within 24 hours.`
+    }
+  ];
+  writeOut(
+    `${lp.slug}/index.html`,
+    renderShell({
+      title: lp.title,
+      description: lp.desc,
+      canonicalPath: lPath,
+      activeSlug: "legal",
+      gameId: "hub",
+      scenarioSlug: lp.slug,
+      geoJsonLd: buildGeoGraph({
+        studio,
+        pageUrl: fullUrl(lPath),
+        pageTitle: lp.title,
+        pageDescription: lp.desc,
+        appName: studio.studioName,
+        faqs,
+        dateModified: today
+      }),
+      bodyHtml: `<div class="vp-eyebrow">LEGAL & COMPLIANCE</div><h1>${esc(lp.h1)}</h1>${lp.body}`
+    })
+  );
+  allUrls.push(lPath);
+}
+
+// 6. Friendly 404.html
 writeOut(
   "404.html",
   renderShell({
@@ -562,7 +703,7 @@ writeOut(
   })
 );
 
-// 6. sitemap.xml & robots.txt (GEO-friendly AI crawler allowlist)
+// 7. sitemap.xml & robots.txt
 writeOut(
   "sitemap.xml",
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${allUrls

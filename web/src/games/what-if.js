@@ -1,6 +1,5 @@
 /**
- * Game 2: What If? Parallel Life Gacha (Borrowed from Closer Dreamer TV)
- * Spin N / R / SR / SSR alternate-timeline endings in Day or After Dark mode.
+ * Game 2: What If? Parallel Life Gacha (N/R/SR/SSR + PNG Story Card)
  */
 (function initWhatIf() {
   const root = document.getElementById("vp-game-root");
@@ -51,7 +50,10 @@
           <button class="vp-btn vp-btn-primary" data-act="spin">Spin Timeline</button>
           <button class="vp-btn vp-btn-gold" data-act="reroll">Reroll for SSR</button>
         </div>
-        <button class="vp-link-btn" data-act="unlock">${passActive ? "Share your SSR ending" : "Unlock After Dark Timelines ($2.99 / 48h)"}</button>
+        <div style="margin-top:10px;">
+          <button class="vp-btn vp-btn-ghost" data-act="save-card">📸 Save SSR Story Card (PNG)</button>
+        </div>
+        <button class="vp-link-btn" data-act="unlock">${passActive ? "All-Access Active" : "Unlock After Dark Timelines ($2.99 / 48h)"}</button>
       </div>
     `;
 
@@ -88,6 +90,15 @@
         return;
       }
       doSpin();
+    });
+    root.querySelector("[data-act='save-card']").addEventListener("click", () => {
+      const r = result || spin(wishInput);
+      window.VPShareCard?.saveOrShare({
+        gameId: "what-if",
+        eyebrow: `PARALLEL LIFE · ${r.rank} PULL`,
+        headline: r.title,
+        subline: r.story.slice(0, 140)
+      });
     });
     root.querySelector("[data-act='unlock']").addEventListener("click", () => {
       window.VPMonetization.openPaywall({ gameId: "what-if", reason: "manual_cta", onUnlocked: render });
