@@ -10,6 +10,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const hooksData = JSON.parse(fs.readFileSync(path.join(__dirname, "hooks.json"), "utf8"));
 const outRoot = path.join(__dirname, "output");
+const liveSiteUrl = (process.env.SITE_URL || "https://mumu-bird.github.io/velvet-party").replace(/\/+$/, "");
 
 function esc(str) {
   return String(str)
@@ -97,6 +98,8 @@ for (const batch of hooksData.batches) {
     totalSlides += 1;
   });
 
+  const resolvedTargetUrl = batch.targetUrl.replace("https://velvetparty.app", liveSiteUrl);
+
   // Preview HTML
   const previewHtml = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>Slideshow Preview: ${esc(batch.id)}</title>
@@ -105,7 +108,7 @@ for (const batch of hooksData.batches) {
 img{width:100%;border-radius:12px;border:1px solid rgba(229,193,123,0.3);}</style></head>
 <body><h1>${esc(batch.id)} (${esc(batch.persona)})</h1>
 <p><strong>Caption:</strong> ${esc(batch.caption)}</p>
-<p><strong>Target URL:</strong> ${esc(batch.targetUrl)}</p>
+<p><strong>Target URL:</strong> <a href="${esc(resolvedTargetUrl)}" style="color:#e5c17b">${esc(resolvedTargetUrl)}</a></p>
 <div class="grid">${fileNames.map((f) => `<img src="${f}" alt="${f}">`).join("")}</div></body></html>`;
   fs.writeFileSync(path.join(dir, "preview.html"), previewHtml, "utf8");
 
@@ -117,7 +120,7 @@ img{width:100%;border-radius:12px;border:1px solid rgba(229,193,123,0.3);}</styl
     platforms: ["tiktok", "instagram_reels", "youtube_shorts"],
     format: "photo_slideshow",
     pg13Compliant: true,
-    targetUrl: batch.targetUrl,
+    targetUrl: resolvedTargetUrl,
     caption: batch.caption,
     slides: fileNames
   };

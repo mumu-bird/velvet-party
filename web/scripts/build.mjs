@@ -120,6 +120,7 @@ function renderShell({
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
   <link rel="canonical" href="${esc(canonicalUrl)}">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2311080c'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23e0537a' font-family='sans-serif' font-weight='800'%3EV%3C/text%3E%3C/svg%3E">
   <link rel="manifest" href="${urlPath("/manifest.json")}">
   <meta name="theme-color" content="#11080c">
   <meta property="og:title" content="${esc(title)}">
